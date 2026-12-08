@@ -1,0 +1,100 @@
+问答系统+RAG 使用说明（可移植版 2026-12-04）
+============================================
+
+本文件夹可以整体拷到任何一台 Windows 电脑使用，不需要改路径。
+所有模型、索引、图谱快照都已随文件夹携带，不联网下载模型。
+
+一、最省事的启动（推荐先试这个）
+--------------------------------
+双击「启动问答系统.bat」或「启动问答系统_BGE.bat」。
+浏览器打开：
+    http://127.0.0.1:5057
+
+第一次使用只需装一次 Python 3.10+（安装时勾选 Add Python to PATH），
+然后在命令行执行：
+    pip install -r requirements.txt
+
+启动脚本会自动找 Python：优先 PATH 里的 python，找不到再试常见的
+Anaconda 路径。若都不行，编辑 bat 文件里的 set "PY=..." 改成你自己的
+python.exe 路径。
+
+二、两种向量模式（自动选择，不用手动改）
+----------------------------------------
+本系统已配置 VECTOR_BACKEND=auto：
+
+1. 如果电脑装了 torch + FlagEmbedding + faiss-cpu（完整模式）：
+   自动启用 BGE-M3 向量检索，状态栏显示「三路 RAG 已就绪」，
+   证据面板标题为「BGE-M3 向量证据」。
+
+2. 如果没装这些重量级依赖（轻量模式）：
+   自动回退到内置 TF-IDF 向量召回，照样能回答，只是检索质量略低。
+   只需要第一节的基础依赖即可，不会报错退出。
+
+想强制某一种模式，编辑 .env 中 VECTOR_BACKEND：
+    auto   优先 BGE，缺依赖自动回退（默认，推荐）
+    bge    强制 BGE，缺依赖时向量检索不可用但系统仍能跑
+    local  只用 TF-IDF，不加载 BGE
+    off    关闭向量检索
+
+三、想启用完整 BGE-M3（可选）
+----------------------------
+1. 建环境（建议 Python 3.11，不要装进 Python 3.14）：
+    conda create -n rag python=3.11 -y
+    conda activate rag
+    pip install -r requirements.txt
+    pip install torch --index-url https://download.pytorch.org/whl/cpu
+    pip install -r requirements-rag.txt
+
+2. 在本文件夹内执行：
+    python build_bge_index.py
+
+    注意：kg_chunks.jsonl 和 kg_bge_m3.faiss 已经随包携带，
+    通常不需要重建。只有更新了图谱数据才需要重新建索引。
+
+3. 双击「启动问答系统_BGE.bat」启动。
+
+模型位置（相对路径，换机不用改）：
+    models\bge-m3                本地 BGE-M3 权重（约 2.2 GB）
+    models\bge-reranker-v2-m3    本地 reranker（约 1.1 GB）
+CPU 模式默认 VECTOR_RERANK=0，不加载 reranker，避免单次问答过慢。
+
+四、配置项说明
+--------------
+DEEPSEEK_API_KEY   DeepSeek 密钥（已内置；换自己的 Key 改这里）
+TAVILY_API_KEY     Tavily 网络检索密钥（已内置）
+DEEPSEEK_MODEL     默认 deepseek-flash（DeepSeek-V4.1-Flash）
+VECTOR_ENABLED=1   是否启用向量检索
+VECTOR_BACKEND=auto auto / bge / local / off
+VECTOR_TOP_K=8      向量召回候选数
+VECTOR_TOP_N=5      送入模型的向量证据条数
+VECTOR_USE_FP16=0   GPU 可设 1
+VECTOR_RERANK=0     CPU 建议 0；GPU 可设 1 启用 reranker
+VECTOR_MODEL=models\bge-m3          相对路径，自动定位到本文件夹
+VECTOR_RERANKER=models\bge-reranker-v2-m3
+FLASK_PORT=5057     端口，和综合版 5055 分开
+
+五、文件说明
+------------
+app.py                  Flask 入口（含相对路径自动解析，换机可用）
+vector_retriever.py     图谱分块、TF-IDF 回退、BGE-M3 + FAISS + reranker
+build_bge_index.py      构建 kg_chunks.jsonl 与 kg_bge_m3.faiss
+kg_retriever.py         本地图谱规则检索
+tavily_client.py        Tavily 网络检索
+prompts.py              三路证据提示词
+graph_data.json         图谱快照（749 实例 / 3339 属性 / 770 关系）
+kg_chunks.jsonl         1451 个图谱文本块（已随包）
+kg_bge_m3.faiss         1024 维 FAISS 索引（已随包）
+models/                 BGE-M3 与 reranker 本地权重（约 6.5 GB，必须随包）
+templates/ static/      页面与证据面板
+requirements.txt        基础依赖（必装）
+requirements-rag.txt    BGE 可选依赖
+.env                    密钥与配置（含 Key，不要外传）
+backup_before_portable_2026-12-04/  本次可移植改造前的原文件备份
+
+六、注意事项
+------------
+- 每次回答都要联网调用 DeepSeek API；Tavily 网络检索失败会自动降级。
+- 本系统读取 graph_data.json 快照，不实时连接 Neo4j，不需要装数据库。
+- .env 和 config 含 API Key，是随包共享的，不要上传到网盘或 GitHub。
+- 更新图谱后需重新导出 graph_data.json，并运行 build_bge_index.py 重建索引。
+- 若整个文件夹移动到别的盘或别的电脑，无需改任何路径，app.py 会自动定位。

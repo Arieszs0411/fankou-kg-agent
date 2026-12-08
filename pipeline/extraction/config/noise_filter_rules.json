@@ -1,0 +1,71 @@
+{
+  "_说明": "噪声过滤规则。conservative 模式只过滤明显噪声，strict 模式才强制谓词进入本体/项目关系列表。",
+  "valid_predicates": [
+    "上覆",
+    "下伏",
+    "位于",
+    "具有",
+    "分析",
+    "划分",
+    "包含",
+    "反映",
+    "受影响",
+    "圈定",
+    "富集于",
+    "对应",
+    "属于",
+    "形成",
+    "形成于",
+    "影响",
+    "控制",
+    "推断",
+    "早于",
+    "晚于",
+    "解析",
+    "解译",
+    "评价",
+    "调查",
+    "采用",
+    "采集",
+    "侵入",
+    "赋存于",
+    "产出于",
+    "控矿",
+    "含矿",
+    "赋矿",
+    "围岩",
+    "接触"
+  ],
+  "min_subject_length": 2,
+  "min_object_length": 2,
+  "max_subject_length": 40,
+  "max_object_length": 80,
+  "block_predicates_containing": [
+    "fallback",
+    "attribute",
+    "unknown",
+    "其他"
+  ],
+  "block_subject_patterns": [
+    "^\\d+$",
+    "^第?\\d+[页行列]$",
+    "^表\\d+$"
+  ],
+  "block_object_patterns": [
+    "^\\d+\\.?\\d*$",
+    "^见?表\\d+$",
+    "^图\\d+$"
+  ],
+  "block_extract_path": [
+    "fallback_attribute"
+  ],
+  "keep_extract_path": [
+    "llm",
+    "fallback_relation",
+    "rule",
+    "table_candidate",
+    "augmented_from_triple",
+    "text",
+    "table"
+  ]
+}

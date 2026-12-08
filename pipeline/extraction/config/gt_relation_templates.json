@@ -1,0 +1,59 @@
+{
+  "templates": [
+    {
+      "template_id": "stratigraphic_order",
+      "subject_types": ["地层", "组", "段"],
+      "predicates": ["上覆", "下伏"],
+      "object_types": ["地层", "组", "段"],
+      "description": "地层上下覆关系"
+    },
+    {
+      "template_id": "location",
+      "subject_types": ["矿床", "矿体", "岩体", "异常", "地层"],
+      "predicates": ["位于", "赋存于", "产出于"],
+      "object_types": ["地区", "构造", "地层", "岩体", "成矿带"]
+    },
+    {
+      "template_id": "control",
+      "subject_types": ["构造", "断裂", "褶皱", "岩体"],
+      "predicates": ["控制", "控矿", "影响"],
+      "object_types": ["矿床", "矿体", "矿化", "蚀变"]
+    },
+    {
+      "template_id": "property",
+      "subject_types": ["地层", "岩体", "矿体", "矿床", "矿石"],
+      "predicates": ["具有"],
+      "object_types": ["岩性", "矿物", "矿化", "蚀变", "品位", "厚度", "产状", "特征"]
+    },
+    {
+      "template_id": "age",
+      "subject_types": ["地层", "岩体", "矿床", "矿化"],
+      "predicates": ["形成于"],
+      "object_types": ["时代", "年龄", "年代"]
+    },
+    {
+      "template_id": "analysis_method",
+      "subject_types": ["样品", "分析对象", "地质对象"],
+      "predicates": ["采用"],
+      "object_types": ["分析方法", "测试方法"]
+    },
+    {
+      "template_id": "analysis_result",
+      "subject_types": ["样品", "分析对象", "地质对象"],
+      "predicates": ["分析"],
+      "object_types": ["分析结果", "测试结果"]
+    },
+    {
+      "template_id": "element_enrichment",
+      "subject_types": ["异常", "样品", "矿体", "矿石", "地质对象"],
+      "predicates": ["富集于"],
+      "object_types": ["元素"]
+    },
+    {
+      "template_id": "intrusion",
+      "subject_types": ["侵入岩", "岩体", "岩株", "岩脉"],
+      "predicates": ["侵入", "影响"],
+      "object_types": ["地层", "岩体", "围岩"]
+    }
+  ]
+}

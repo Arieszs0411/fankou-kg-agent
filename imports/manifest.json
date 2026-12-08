@@ -1,0 +1,1242 @@
+{
+  "source_root": "<WORKSPACE>",
+  "file_count": 206,
+  "entries": [
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\assets\\app.js",
+      "target": "apps\\01-graph-qa-standalone\\assets\\app.js",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\assets\\engine.js",
+      "target": "apps\\01-graph-qa-standalone\\assets\\engine.js",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\assets\\style.css",
+      "target": "apps\\01-graph-qa-standalone\\assets\\style.css",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\config.js",
+      "target": "apps\\01-graph-qa-standalone\\config.js",
+      "status": "sanitized"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\graph-data.js",
+      "target": "apps\\01-graph-qa-standalone\\graph-data.js",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\使用说明.txt",
+      "target": "apps\\01-graph-qa-standalone\\使用说明.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\原始数据\\result1.json",
+      "target": "apps\\01-graph-qa-standalone\\原始数据\\result1.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-01",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\图谱问答系统.html",
+      "target": "apps\\01-graph-qa-standalone\\图谱问答系统.html",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\.env.example",
+      "target": "apps\\02-graph-rag-hybrid\\.env.example",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\.gitignore",
+      "target": "apps\\02-graph-rag-hybrid\\.gitignore",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\app.py",
+      "target": "apps\\02-graph-rag-hybrid\\app.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\deepseek_client.py",
+      "target": "apps\\02-graph-rag-hybrid\\deepseek_client.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\graph_data.json",
+      "target": "apps\\02-graph-rag-hybrid\\graph_data.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\kg_retriever.py",
+      "target": "apps\\02-graph-rag-hybrid\\kg_retriever.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\prompts.py",
+      "target": "apps\\02-graph-rag-hybrid\\prompts.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\README.md",
+      "target": "apps\\02-graph-rag-hybrid\\README.md",
+      "status": "sanitized"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\requirements.txt",
+      "target": "apps\\02-graph-rag-hybrid\\requirements.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\static\\app.js",
+      "target": "apps\\02-graph-rag-hybrid\\static\\app.js",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\static\\style.css",
+      "target": "apps\\02-graph-rag-hybrid\\static\\style.css",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\tavily_client.py",
+      "target": "apps\\02-graph-rag-hybrid\\tavily_client.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\templates\\index.html",
+      "target": "apps\\02-graph-rag-hybrid\\templates\\index.html",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\使用说明.txt",
+      "target": "apps\\02-graph-rag-hybrid\\使用说明.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\原始数据\\result1.json",
+      "target": "apps\\02-graph-rag-hybrid\\原始数据\\result1.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-02",
+      "source": "问答系统综合版\\问答系统综合版\\启动问答系统.bat",
+      "target": "apps\\02-graph-rag-hybrid\\启动问答系统.bat",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\.env.example",
+      "target": "apps\\03-graph-rag-vector\\.env.example",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\.gitignore",
+      "target": "apps\\03-graph-rag-vector\\.gitignore",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\app.py",
+      "target": "apps\\03-graph-rag-vector\\app.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\build_bge_index.py",
+      "target": "apps\\03-graph-rag-vector\\build_bge_index.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\build_rag50_report.py",
+      "target": "apps\\03-graph-rag-vector\\build_rag50_report.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\deepseek_client.py",
+      "target": "apps\\03-graph-rag-vector\\deepseek_client.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\eval_50.py",
+      "target": "apps\\03-graph-rag-vector\\eval_50.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\graph_data.json",
+      "target": "apps\\03-graph-rag-vector\\graph_data.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\kg_bge_m3.faiss",
+      "target": "apps\\03-graph-rag-vector\\kg_bge_m3.faiss",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\kg_chunks.jsonl",
+      "target": "apps\\03-graph-rag-vector\\kg_chunks.jsonl",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\kg_retriever.py",
+      "target": "apps\\03-graph-rag-vector\\kg_retriever.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\prompts.py",
+      "target": "apps\\03-graph-rag-vector\\prompts.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\rag50_raw.json",
+      "target": "apps\\03-graph-rag-vector\\rag50_raw.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\README.md",
+      "target": "apps\\03-graph-rag-vector\\README.md",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\requirements-rag.txt",
+      "target": "apps\\03-graph-rag-vector\\requirements-rag.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\requirements.txt",
+      "target": "apps\\03-graph-rag-vector\\requirements.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\static\\app.js",
+      "target": "apps\\03-graph-rag-vector\\static\\app.js",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\static\\style.css",
+      "target": "apps\\03-graph-rag-vector\\static\\style.css",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\tavily_client.py",
+      "target": "apps\\03-graph-rag-vector\\tavily_client.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\templates\\index.html",
+      "target": "apps\\03-graph-rag-vector\\templates\\index.html",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\vector_retriever.py",
+      "target": "apps\\03-graph-rag-vector\\vector_retriever.py",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\使用说明.txt",
+      "target": "apps\\03-graph-rag-vector\\使用说明.txt",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\原始数据\\result1.json",
+      "target": "apps\\03-graph-rag-vector\\原始数据\\result1.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\启动问答系统.bat",
+      "target": "apps\\03-graph-rag-vector\\启动问答系统.bat",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\启动问答系统_BGE.bat",
+      "target": "apps\\03-graph-rag-vector\\启动问答系统_BGE.bat",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\rag50_raw.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\rag50_raw.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\README.md",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\README.md",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\results_rag50.csv",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\results_rag50.csv",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\scores_rag50.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\scores_rag50.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\metrics.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\metrics.json",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\results_rag50.csv",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\results_rag50.csv",
+      "status": "copied"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\评分汇总.xlsx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\评分汇总.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\问答系统+RAG_50题评分.xlsx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\问答系统+RAG_50题评分.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "app-03",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\问答系统+RAG_50题评测报告.docx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\问答系统+RAG_50题评测报告.docx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\clear_cache.py",
+      "target": "pipeline\\extraction\\app\\clear_cache.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\config.py",
+      "target": "pipeline\\extraction\\app\\config.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\make_delivery_package.py",
+      "target": "pipeline\\extraction\\app\\make_delivery_package.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\output_organizer.py",
+      "target": "pipeline\\extraction\\app\\output_organizer.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\postprocess_runner.py",
+      "target": "pipeline\\extraction\\app\\postprocess_runner.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\requirements.txt",
+      "target": "pipeline\\extraction\\app\\requirements.txt",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\app\\run_all.py",
+      "target": "pipeline\\extraction\\app\\run_all.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\config.json",
+      "target": "pipeline\\extraction\\config\\config.json",
+      "status": "sanitized"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\entity_aliases_seed.json",
+      "target": "pipeline\\extraction\\config\\entity_aliases_seed.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\gt_relation_templates.json",
+      "target": "pipeline\\extraction\\config\\gt_relation_templates.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\noise_filter_rules.json",
+      "target": "pipeline\\extraction\\config\\noise_filter_rules.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\ontology_schema.json",
+      "target": "pipeline\\extraction\\config\\ontology_schema.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\predicate_aliases.json",
+      "target": "pipeline\\extraction\\config\\predicate_aliases.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\predicate_inverse.json",
+      "target": "pipeline\\extraction\\config\\predicate_inverse.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\config\\prompt_templates\\gt_constrained_v1.json",
+      "target": "pipeline\\extraction\\config\\prompt_templates\\gt_constrained_v1.json",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\eval_output\\评测结果会生成在这里.txt",
+      "target": "pipeline\\extraction\\eval_output\\评测结果会生成在这里.txt",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\gt\\可选_如需评测请把GT文件放在这里.txt",
+      "target": "pipeline\\extraction\\gt\\可选_如需评测请把GT文件放在这里.txt",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\__init__.py",
+      "target": "pipeline\\extraction\\postprocess\\__init__.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\attribute_converter.py",
+      "target": "pipeline\\extraction\\postprocess\\attribute_converter.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\config.py",
+      "target": "pipeline\\extraction\\postprocess\\config.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\entity_normalizer.py",
+      "target": "pipeline\\extraction\\postprocess\\entity_normalizer.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\kg_cleaner.py",
+      "target": "pipeline\\extraction\\postprocess\\kg_cleaner.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\noise_filter.py",
+      "target": "pipeline\\extraction\\postprocess\\noise_filter.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\quality_report.py",
+      "target": "pipeline\\extraction\\postprocess\\quality_report.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\relation_normalizer.py",
+      "target": "pipeline\\extraction\\postprocess\\relation_normalizer.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\sample_review.py",
+      "target": "pipeline\\extraction\\postprocess\\sample_review.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\postprocess\\table_quality_gate.py",
+      "target": "pipeline\\extraction\\postprocess\\table_quality_gate.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\README.md",
+      "target": "pipeline\\extraction\\README.md",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\requirements.txt",
+      "target": "pipeline\\extraction\\requirements.txt",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\build_entity_aliases.py",
+      "target": "pipeline\\extraction\\scripts\\build_entity_aliases.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\check_api.py",
+      "target": "pipeline\\extraction\\scripts\\check_api.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\check_graph_consistency.py",
+      "target": "pipeline\\extraction\\scripts\\check_graph_consistency.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\chunking.py",
+      "target": "pipeline\\extraction\\scripts\\chunking.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\clear_cache.py",
+      "target": "pipeline\\extraction\\scripts\\clear_cache.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\config.py",
+      "target": "pipeline\\extraction\\scripts\\config.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\deepseek_client.py",
+      "target": "pipeline\\extraction\\scripts\\deepseek_client.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\diagnose_direction_mismatch.py",
+      "target": "pipeline\\extraction\\scripts\\diagnose_direction_mismatch.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\diagnose_noise.py",
+      "target": "pipeline\\extraction\\scripts\\diagnose_noise.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\diagnose_predicate_alignment.py",
+      "target": "pipeline\\extraction\\scripts\\diagnose_predicate_alignment.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\entity_normalizer.py",
+      "target": "pipeline\\extraction\\scripts\\entity_normalizer.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\eval_metrics.py",
+      "target": "pipeline\\extraction\\scripts\\eval_metrics.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\eval_table_extraction.py",
+      "target": "pipeline\\extraction\\scripts\\eval_table_extraction.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\extraction_pipeline.py",
+      "target": "pipeline\\extraction\\scripts\\extraction_pipeline.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\generate_client_summary.py",
+      "target": "pipeline\\extraction\\scripts\\generate_client_summary.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\generate_output_fingerprint.py",
+      "target": "pipeline\\extraction\\scripts\\generate_output_fingerprint.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\gt_parser.py",
+      "target": "pipeline\\extraction\\scripts\\gt_parser.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\io_utils.py",
+      "target": "pipeline\\extraction\\scripts\\io_utils.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\noise_filter.py",
+      "target": "pipeline\\extraction\\scripts\\noise_filter.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\normalize_triples_predicates.py",
+      "target": "pipeline\\extraction\\scripts\\normalize_triples_predicates.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\postprocess.py",
+      "target": "pipeline\\extraction\\scripts\\postprocess.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\predicate_normalizer.py",
+      "target": "pipeline\\extraction\\scripts\\predicate_normalizer.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\prompts.py",
+      "target": "pipeline\\extraction\\scripts\\prompts.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\run_extract.py",
+      "target": "pipeline\\extraction\\scripts\\run_extract.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\run_postprocess.py",
+      "target": "pipeline\\extraction\\scripts\\run_postprocess.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\schemas.py",
+      "target": "pipeline\\extraction\\scripts\\schemas.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\scripts\\table_processing.py",
+      "target": "pipeline\\extraction\\scripts\\table_processing.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\tools\\utf8_bom_bat.py",
+      "target": "pipeline\\extraction\\tools\\utf8_bom_bat.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\tools\\write_oneclick_bat.py",
+      "target": "pipeline\\extraction\\tools\\write_oneclick_bat.py",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\一致性自检.bat",
+      "target": "pipeline\\extraction\\一致性自检.bat",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\一键抽取.bat",
+      "target": "pipeline\\extraction\\一键抽取.bat",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\一键评测.bat",
+      "target": "pipeline\\extraction\\一键评测.bat",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\安装环境.bat",
+      "target": "pipeline\\extraction\\安装环境.bat",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\检查API.bat",
+      "target": "pipeline\\extraction\\检查API.bat",
+      "status": "copied"
+    },
+    {
+      "group": "pipeline-extraction",
+      "source": "文献抽取与合并\\delivery\\清除缓存.bat",
+      "target": "pipeline\\extraction\\清除缓存.bat",
+      "status": "copied"
+    },
+    {
+      "group": "sample-extraction-report",
+      "source": "文献抽取与合并\\delivery\\output\\01_客户查看报告.md",
+      "target": "data\\samples\\extraction\\01_客户查看报告.md",
+      "status": "copied"
+    },
+    {
+      "group": "sample-extraction-quality",
+      "source": "文献抽取与合并\\delivery\\output\\02_图谱质量报告.md",
+      "target": "data\\samples\\extraction\\02_图谱质量报告.md",
+      "status": "copied"
+    },
+    {
+      "group": "sample-extraction-review",
+      "source": "文献抽取与合并\\delivery\\output\\sample_review_report.md",
+      "target": "data\\samples\\extraction\\sample_review_report.md",
+      "status": "copied"
+    },
+    {
+      "group": "sample-triples",
+      "source": "文献抽取与合并\\delivery\\output\\04_清洗后三元组表.csv",
+      "target": "data\\samples\\extraction\\04_清洗后三元组表.csv",
+      "status": "copied"
+    },
+    {
+      "group": "sample-entities",
+      "source": "文献抽取与合并\\delivery\\output\\03_清洗后实体表.csv",
+      "target": "data\\samples\\extraction\\03_清洗后实体表.csv",
+      "status": "copied"
+    },
+    {
+      "group": "annotation-master",
+      "source": "文献抽取与合并\\人工抽取结果.xlsx",
+      "target": "data\\annotation\\人工抽取结果.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取1、2.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取1、2.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取3.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取3.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取4.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取4.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取5.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取5.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取6.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取6.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batches",
+      "source": "文献抽取与合并\\标注\\文献抽取7.xlsx",
+      "target": "data\\annotation\\分篇标注\\文献抽取7.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "machine-result",
+      "source": "机器抽取\\result_final.json",
+      "target": "data\\machine-extraction\\result_final.json",
+      "status": "copied"
+    },
+    {
+      "group": "machine-normalized",
+      "source": "机器抽取\\triples_final_normalized.xlsx",
+      "target": "data\\machine-extraction\\triples_final_normalized.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "sample-entity-standard",
+      "source": "文献抽取与合并\\抽取数据清洗\\实体标准名称表(3).xlsx",
+      "target": "data\\samples\\extraction\\实体标准名称表.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "sample-instance-template",
+      "source": "技术路线\\实例抽取(构造).xlsx",
+      "target": "data\\samples\\实例抽取模板.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "nb-machine-extraction",
+      "source": "机器抽取\\RAG_muti.ipynb",
+      "target": "pipeline\\notebooks\\machine-extraction\\RAG_muti.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-machine-extraction",
+      "source": "机器抽取\\RAG_text.ipynb",
+      "target": "pipeline\\notebooks\\machine-extraction\\RAG_text.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-machine-extraction",
+      "source": "机器抽取\\RAG_三元组抽取.ipynb",
+      "target": "pipeline\\notebooks\\machine-extraction\\RAG_三元组抽取.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-machine-extraction",
+      "source": "机器抽取\\RAG_三元组抽取_test.ipynb",
+      "target": "pipeline\\notebooks\\machine-extraction\\RAG_三元组抽取_test.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\back-end.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\back-end.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\excel_to_json.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\excel_to_json.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\将json导入neo4j.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\将json导入neo4j.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\文献合并.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\文献合并.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\模型微调+标准化匹配.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\模型微调+标准化匹配.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "nb-literature-merge",
+      "source": "文献抽取与合并\\模型微调代码.ipynb",
+      "target": "pipeline\\notebooks\\literature-merge\\模型微调代码.ipynb",
+      "status": "sanitized-notebook"
+    },
+    {
+      "group": "script-clean",
+      "source": "文献抽取与合并\\数据清洗.py",
+      "target": "pipeline\\scripts\\数据清洗.py",
+      "status": "copied"
+    },
+    {
+      "group": "script-merge",
+      "source": "文献抽取与合并\\文献合并.py",
+      "target": "pipeline\\scripts\\文献合并.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-xlsx2json",
+      "source": "机器抽取\\xlsx_to_json.py",
+      "target": "pipeline\\scripts\\xlsx_to_json.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-neo4j",
+      "source": "机器抽取\\neo4j数据导入.py",
+      "target": "pipeline\\scripts\\neo4j数据导入.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-triple-clean",
+      "source": "机器抽取\\三元组清理.py",
+      "target": "pipeline\\scripts\\三元组清理.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-translation",
+      "source": "机器抽取\\translation.py",
+      "target": "pipeline\\scripts\\translation.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-normalization",
+      "source": "机器抽取\\normalization.py",
+      "target": "pipeline\\scripts\\normalization.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "script-standardisation",
+      "source": "机器抽取\\standardisation.py",
+      "target": "pipeline\\scripts\\standardisation.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "graph-json",
+      "source": "问答系统综合版\\问答系统综合版\\graph_data.json",
+      "target": "data\\graph\\graph_data.json",
+      "status": "copied"
+    },
+    {
+      "group": "graph-raw",
+      "source": "问答系统综合版\\问答系统综合版\\原始数据\\result1.json",
+      "target": "data\\graph\\result1.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-toolkit-doc",
+      "source": "成果交付\\大创\\评测工具包_更新后\\01_评测方法.md",
+      "target": "eval\\toolkit\\01_评测方法.md",
+      "status": "sanitized"
+    },
+    {
+      "group": "eval-toolkit-prompt",
+      "source": "成果交付\\大创\\评测工具包_更新后\\02_基线prompt.txt",
+      "target": "eval\\toolkit\\02_基线prompt.txt",
+      "status": "copied"
+    },
+    {
+      "group": "eval-toolkit-model",
+      "source": "成果交付\\大创\\评测工具包_更新后\\03_模型与环境.md",
+      "target": "eval\\toolkit\\03_模型与环境.md",
+      "status": "copied"
+    },
+    {
+      "group": "eval-toolkit-readme",
+      "source": "成果交付\\大创\\评测工具包_更新后\\README.md",
+      "target": "eval\\toolkit\\README_原版.md",
+      "status": "sanitized"
+    },
+    {
+      "group": "eval-toolkit-baseline",
+      "source": "成果交付\\大创\\评测工具包_更新后\\baseline_data.py",
+      "target": "eval\\toolkit\\baseline_data.py",
+      "status": "copied"
+    },
+    {
+      "group": "eval-toolkit-stats",
+      "source": "成果交付\\大创\\评测工具包_更新后\\kg_stats.py",
+      "target": "eval\\toolkit\\kg_stats.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "eval-toolkit-audit",
+      "source": "成果交付\\大创\\评测工具包_更新后\\kg_audit_repair.py",
+      "target": "eval\\toolkit\\kg_audit_repair.py",
+      "status": "sanitized"
+    },
+    {
+      "group": "eval-toolkit-score",
+      "source": "成果交付\\大创\\评测工具包_更新后\\score.py",
+      "target": "eval\\toolkit\\score.py",
+      "status": "copied"
+    },
+    {
+      "group": "eval-toolkit-bank",
+      "source": "成果交付\\大创\\评测工具包_更新后\\凡口矿图谱问答_50题题库.xlsx",
+      "target": "eval\\toolkit\\凡口矿图谱问答_50题题库.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-3sys",
+      "source": "成果交付\\大创\\三系统对比\\comparison_data.json",
+      "target": "eval\\reports\\三系统对比\\comparison_data.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-3sys",
+      "source": "成果交付\\大创\\三系统对比\\三系统对比.xlsx",
+      "target": "eval\\reports\\三系统对比\\三系统对比.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-3sys",
+      "source": "成果交付\\大创\\三系统对比\\评测对比报告.md",
+      "target": "eval\\reports\\三系统对比\\评测对比报告.md",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-4sys",
+      "source": "成果交付\\大创\\四系统对比\\comparison_data.json",
+      "target": "eval\\reports\\四系统对比\\comparison_data.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-4sys",
+      "source": "成果交付\\大创\\四系统对比\\四系统对比.xlsx",
+      "target": "eval\\reports\\四系统对比\\四系统对比.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-4sys",
+      "source": "成果交付\\大创\\四系统对比\\评测对比报告.md",
+      "target": "eval\\reports\\四系统对比\\评测对比报告.md",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\hybrid_eval_raw.json",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\hybrid_eval_raw.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\hybrid_scores.json",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\hybrid_scores.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\README.md",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\README.md",
+      "status": "sanitized"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\results_hybrid.csv",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\results_hybrid.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\run_output\\kg_stats.txt",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\run_output\\kg_stats.txt",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\run_output\\result1_audit.csv",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\run_output\\result1_audit.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\run_output\\result1_log.csv",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\run_output\\result1_log.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\run_output\\result1_repaired.json",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\run_output\\result1_repaired.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\run_output\\result1_summary.json",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\run_output\\result1_summary.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\toolkit_score\\metrics.json",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\toolkit_score\\metrics.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\toolkit_score\\results_hybrid.csv",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\toolkit_score\\results_hybrid.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\toolkit_score\\评分汇总.xlsx",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\toolkit_score\\评分汇总.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\问答系统综合版_评分明细.xlsx",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\问答系统综合版_评分明细.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-hybrid",
+      "source": "成果交付\\大创\\综合版评测_2026-11-21\\问答系统综合版_评测报告.docx",
+      "target": "eval\\reports\\综合版评测_2026-11-21\\问答系统综合版_评测报告.docx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\rag50_raw.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\rag50_raw.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\README.md",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\README.md",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\results_rag50.csv",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\results_rag50.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\scores_rag50.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\scores_rag50.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\metrics.json",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\metrics.json",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\results_rag50.csv",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\results_rag50.csv",
+      "status": "copied"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\toolkit_score\\评分汇总.xlsx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\toolkit_score\\评分汇总.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\问答系统+RAG_50题评分.xlsx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\问答系统+RAG_50题评分.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "eval-report-rag50",
+      "source": "成果交付\\问答系统+RAG\\评测_50题_2026-11-26\\问答系统+RAG_50题评测报告.docx",
+      "target": "apps\\03-graph-rag-vector\\评测_50题_2026-11-26\\问答系统+RAG_50题评测报告.docx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "asset-preview-kg",
+      "source": "图谱问答系统图谱版\\图谱问答系统\\预览.png",
+      "target": "assets\\preview-01-graph-qa.png",
+      "status": "copied-binary"
+    },
+    {
+      "group": "asset-preview-hybrid",
+      "source": "问答系统综合版\\问答系统综合版\\预览.png",
+      "target": "assets\\preview-02-hybrid.png",
+      "status": "copied-binary"
+    },
+    {
+      "group": "asset-preview-rag",
+      "source": "成果交付\\问答系统+RAG\\预览.png",
+      "target": "assets\\preview-03-rag.png",
+      "status": "copied-binary"
+    },
+    {
+      "group": "asset-flow",
+      "source": "答辩\\流程图.jpg",
+      "target": "assets\\workflow.jpg",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献抽取2(1).xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取2.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献抽取6(1).xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取6.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献抽取7(2).xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取7.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献提取3（3）.xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取3.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献提取4.xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取4.xlsx",
+      "status": "copied-binary"
+    },
+    {
+      "group": "annotation-batch2",
+      "source": "材料(1).zip!材料/文献抽取/文献提取8.xlsx",
+      "target": "data/annotation/分篇标注/第二批/文献抽取8.xlsx",
+      "status": "copied-binary"
+    }
+  ]
+}

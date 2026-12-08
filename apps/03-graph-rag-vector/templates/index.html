@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>问答系统+RAG · 图谱 + 向量 + 网络</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">
+          <strong>凡口矿知识图谱</strong>
+          <small>KG + VECTOR + WEB</small>
+        </span>
+      </a>
+
+      <div class="top-actions">
+        <div class="status-pill" id="status-pill" title="检索服务状态">
+          <span class="status-dot"></span>
+          <span id="status-text">检查服务</span>
+        </div>
+        <button class="ghost-button" id="clear-button" type="button" title="清空当前对话">
+          清空对话
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="chat-panel" aria-label="对话区">
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="welcome-card">
+            <div class="eyebrow">HYBRID KNOWLEDGE Q&amp;A</div>
+            <h1>欢迎来到凡口铅锌矿<br>问答系统</h1>
+            <p class="welcome-desc">
+              先用 Neo4j 图谱找结构化事实，再用向量检索补齐语义召回，
+              最后用 Tavily 获取网络资料，由 DeepSeek 综合回答。
+            </p>
+
+            <div class="pipeline">
+              <span class="pipeline-step">Neo4j 图谱</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step">向量检索</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step">Tavily 网络</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step">DeepSeek 综合</span>
+            </div>
+
+            <div class="local-banner">
+              <span class="mini-dot"></span>
+              <span id="data-banner"><b>三路检索模式</b> · 图谱 + 向量 + 网络</span>
+            </div>
+
+            <div class="suggestions" id="suggestions">
+              <button class="suggestion" type="button" data-question="凡口铅锌矿的矿床类型和规模是什么？">
+                <span class="suggestion-index">01</span>
+                <span>凡口铅锌矿的矿床类型和规模</span>
+              </button>
+              <button class="suggestion" type="button" data-question="VCR法用在哪些采场？">
+                <span class="suggestion-index">02</span>
+                <span>VCR 法用在哪些采场</span>
+              </button>
+              <button class="suggestion" type="button" data-question="F3断层与成矿有什么关系？">
+                <span class="suggestion-index">03</span>
+                <span>F3 断层与成矿的关系</span>
+              </button>
+              <button class="suggestion" type="button" data-question="凡口铅锌矿的采矿方法有哪些？">
+                <span class="suggestion-index">04</span>
+                <span>凡口铅锌矿的采矿方法</span>
+              </button>
+            </div>
+
+            <div class="corpus-stats">
+              <span><b id="stat-entities">102</b> 类别</span>
+              <span><b id="stat-instances">749</b> 实例</span>
+              <span><b id="stat-properties">3339</b> 属性</span>
+              <span><b id="stat-relations">770</b> 关系</span>
+            </div>
+          </article>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <div class="composer-box">
+            <textarea
+              id="question-input"
+              name="question"
+              rows="1"
+              maxlength="500"
+              placeholder="问一个关于凡口铅锌矿的问题，例如：F3 断层控制了哪些矿体？"
+              aria-label="输入问题"
+              required
+            ></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="发送问题">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="composer-hint">
+            <span>Enter 发送 · Shift + Enter 换行</span>
+            <span id="char-count">0 / 500</span>
+          </div>
+        </form>
+      </section>
+
+      <aside class="evidence-panel" aria-label="检索证据">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow">RETRIEVAL EVIDENCE</div>
+            <h2>检索证据</h2>
+          </div>
+          <span class="evidence-count" id="evidence-count">0</span>
+        </div>
+
+        <div class="evidence-list" id="evidence">
+          <div class="evidence-empty">
+            <div class="empty-graphic" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <p>提问后，这里会同时显示图谱、向量和网络三类证据。</p>
+          </div>
+        </div>
+
+        <details class="context-box" id="context-box">
+          <summary>查看送入模型的图谱上下文</summary>
+          <pre id="context-text">暂无</pre>
+        </details>
+
+        <div class="panel-foot">
+          <span class="mini-dot"></span>
+          <span>Neo4j + 向量检索 + Tavily + DeepSeek · <a href="/api/health" target="_blank" rel="noopener">服务状态</a></span>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <noscript>这个问答页面需要启用 JavaScript。</noscript>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+

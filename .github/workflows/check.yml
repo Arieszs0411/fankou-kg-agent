@@ -1,0 +1,26 @@
+name: 仓库自检
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          pip install openpyxl
+
+      - name: 运行仓库自检（密钥 / 结构 / 语法 / JSON / 链接）
+        run: python tools/check_repo.py

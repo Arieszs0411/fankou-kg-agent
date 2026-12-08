@@ -1,0 +1,40 @@
+{
+  "_schema": "generated_schema_v1",
+  "_for": "main.py extract 当前硬编码期望独立 JSON；本文件为 config 镜像 + 元数据",
+  "version": "1.0-generated",
+  "entity_types": [
+    "地质实体-矿床",
+    "地质实体-岩石",
+    "地质实体-构造",
+    "地质实体-地层",
+    "地质实体-矿物",
+    "地质要素-化学元素",
+    "地质要素-化探异常",
+    "地质过程-成矿作用",
+    "地质过程-蚀变作用",
+    "地质年代"
+  ],
+  "relation_types": [
+    "控制",
+    "位于",
+    "赋存于",
+    "包含",
+    "形成",
+    "伴生",
+    "指示",
+    "分布于"
+  ],
+  "paths": {
+    "raw_data": "data/raw/",
+    "annotations": "data/annotations/",
+    "processed": "data/processed/",
+    "embeddings": "data/embeddings/",
+    "models": "models/",
+    "output": "output/",
+    "ontology_owl": "data/ontology/output.owl",
+    "ontology_constraints": "data/ontology/ontology_constraints.generated.json",
+    "input_kg": "data/processed/input_kg.json",
+    "output_kg": "output/merged_kg.json",
+    "output_html": "output/知识图谱_可视化.html"
+  }
+}

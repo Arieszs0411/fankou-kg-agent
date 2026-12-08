@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+kg_bge_m3.faiss
+models/
+

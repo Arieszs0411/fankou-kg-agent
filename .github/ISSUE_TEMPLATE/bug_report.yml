@@ -1,0 +1,82 @@
+name: Bug 报告
+description: 报告一个可复现的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先搜索是否已有同类 Issue。
+        **请不要贴出任何真实的 API Key**（`sk-…` / `tvly-…`），一律打码。
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及的模块
+      options:
+        - apps/01-graph-qa-standalone（纯前端）
+        - apps/02-graph-rag-hybrid（图谱+网络）
+        - apps/03-graph-rag-vector（图谱+向量+网络）
+        - pipeline/extraction（抽取流水线）
+        - eval（评测脚本）
+        - docs（文档）
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 期望发生什么？实际发生了什么？
+      placeholder: |
+        期望：状态栏显示"三路 RAG 已就绪"
+        实际：显示"回退 TF-IDF"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. cd apps/03-graph-rag-vector
+        2. 复制 .env.example 为 .env，填入 Key
+        3. python app.py
+        4. 打开 http://127.0.0.1:5057
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 完整报错堆栈
+      description: 不要只截一行；请贴完整 traceback。
+      render: shell
+    validations:
+      required: false
+
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      placeholder: Windows 11 / macOS 14 / Ubuntu 22.04
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python 版本
+      placeholder: "3.11.9"
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: 相关配置
+      description: 贴出 .env / config.json 中**与问题相关**的项，Key 请写成 sk-***。
+      render: ini
+    validations:
+      required: false

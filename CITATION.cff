@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "凡口铅锌矿知识图谱与智能问答系统 (Fankou Zn-Pb Mine Knowledge Graph & GraphRAG QA)"
+message: "如果本项目对你的研究有帮助，请按以下格式引用。If you use this project, please cite it as below."
+type: software
+authors:
+  - name: "Fankou KG Project Team"
+    affiliation: "大学生创新创业训练计划项目 / Undergraduate Innovation and Entrepreneurship Training Program"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+url: "https://github.com/<your-account>/fankou-kg-agent"
+repository-code: "https://github.com/<your-account>/fankou-kg-agent"
+keywords:
+  - knowledge graph
+  - GraphRAG
+  - retrieval-augmented generation
+  - geology
+  - mineral deposit
+  - Fankou
+  - Zn-Pb deposit
+  - ontology
+  - large language model
+  - domain question answering
+abstract: >-
+  以广东凡口铅锌矿为对象，构建"本体 → 知识抽取 → 知识图谱 → 检索增强问答 → 系统评测"的完整链路。
+  仓库包含三套问答系统（纯前端图谱问答 / 图谱+网络 / 图谱+BGE-M3向量+网络）、
+  文献三元组抽取流水线、OWL 领域本体、749 实例的知识图谱快照，
+  以及 50 题六维评测的工具包与四系统对比报告。
+preferred-citation:
+  type: misc
+  title: "凡口铅锌矿知识图谱与智能问答系统"
+  year: 2026
+  authors:
+    - name: "Fankou KG Project Team"
+  note: "大学生创新创业训练计划项目"

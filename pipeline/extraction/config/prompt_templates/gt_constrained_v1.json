@@ -1,0 +1,15 @@
+{
+  "prompt_version": "gt_constrained_v1",
+  "profile": "acceptance",
+  "description": "GT 高频关系模板约束型 Prompt，默认用于交付版稳定抽取。",
+  "required_fields": [
+    "subject",
+    "predicate",
+    "object",
+    "subject_type",
+    "object_type",
+    "evidence",
+    "confidence",
+    "template_id"
+  ]
+}

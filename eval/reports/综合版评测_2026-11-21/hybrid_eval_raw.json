@@ -1,0 +1,1448 @@
+{
+  "meta": {
+    "system": "问答系统综合版",
+    "api": "http://127.0.0.1:5056/api/chat",
+    "model": {
+      "model": "deepseek-flash",
+      "model_name": "DeepSeek-V4.1-Flash",
+      "ready": true
+    },
+    "tested_at": "2026-11-21 23:04:23",
+    "protocol": "26 道原题，一题一轮，逐题调用 /api/chat"
+  },
+  "results": [
+    {
+      "id": "A1",
+      "group": "A 单跳·属性",
+      "type": "原题",
+      "question": "凡口铅锌矿位于哪个省、哪个县？",
+      "focus": "地理位置属性是否命中",
+      "rubric": "应含\"广东省\"\"仁化县\"；缺一项按半分",
+      "answer": "## 结论\n凡口铅锌矿位于**广东省韶关市仁化县**境内。\n\n## 知识图谱依据\n知识图谱中“凡口铅锌矿”与“凡口铅锌矿（矿区）”之间存在 `located_in`（位于）关系，说明该矿对应一个具体矿区实体；但图谱现有属性与关系**没有记录省、市、县等行政区划信息**，因此无法仅凭图谱确定所属省份和县。\n\n## 网络补充\n- 百度百科：凡口铅锌矿“位于广东省韶关市仁化县境内，西南距韶关市48公里”，矿区面积约6.07平方公里 [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)。\n- 维基百科：凡口铅锌矿“位于广东省韶关市仁化县，韶关市北48公里” [来源](https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF)。\n- 实物地质资料信息也标注行政区为“广东省韶关市仁化县” [来源](https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160)。\n\n## 来源\n- https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794\n- https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF\n- https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 26,
+      "kg_relations": 11,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        },
+        {
+          "title": "凡口鉛鋅礦",
+          "url": "https://zh.wikipedia.org/zh-mo/%E5%87%A1%E5%8F%A3?oldformat=true"
+        },
+        {
+          "title": "凡口铅锌矿 - 企查查",
+          "url": "https://top.qcc.com/tc/9240de15a023.html"
+        },
+        {
+          "title": "实物资料——广东省韶关市凡口铅锌矿岩心及标本",
+          "url": "https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160"
+        }
+      ],
+      "elapsed_s": 5.65,
+      "stats": {
+        "context_chars": 1204,
+        "instances": 3,
+        "kg_context_chars": 1204,
+        "properties": 26,
+        "relations": 11,
+        "terms": [
+          "凡口铅锌矿",
+          "哪个省",
+          "哪个县"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "凡口铅锌矿位于哪个省、哪个县？"
+      },
+      "error": ""
+    },
+    {
+      "id": "A2",
+      "group": "A 单跳·属性",
+      "type": "原题",
+      "question": "凡口铅锌矿属于什么矿床类型？规模如何？",
+      "focus": "类型+规模两个属性",
+      "rubric": "应给出矿床类型名称与规模表述（大型）；缺一扣分",
+      "answer": "## 结论\n\n凡口铅锌矿是**超大型铅锌矿床**，成因类型以**密西西比河谷型（MVT）铅锌矿床**为主要类比类型；它属于**碳酸盐岩容矿的层控、层状矿床**，也具有**中低温热液矿床**和**多因复成矿床**的属性，并且是**隐伏矿床**。\n\n## 知识图谱依据\n\n- **规模**：矿床规模为“超大型”，图谱同时标注为“超大型层控矿床”“超大型铅锌矿床”“大型-超大型铅锌矿床”。\n- **矿床类型**：\n  - 密西西比河谷型（MVT）/MVT型Pb-Zn矿床（类比类型亦记为“密西西比河谷型(MVT)铅锌矿床”）；\n  - 碳酸盐岩容矿、层控Zn-Pb矿床；层控、层状矿床（最终类型记为“层控、层状矿床”）；\n  - 成因类型：中低温热液矿床、多因复成矿床；\n  - 隐伏矿床。\n- **与典型MVT的差异**：容矿岩石主要为灰岩和泥质灰岩，并非白云岩；不含萤石，重晶石仅局部少量；黄铁矿构成独立矿体；存在菱铁矿矿体；矿物中流体包裹体稀少。\n- **与MVT的相似点**：碳酸盐岩容矿，受断裂和地层严格控制，矿物组合简单（闪锌矿、方铅矿、黄铁矿为主），矿体规模大且连续。\n- **成矿背景**：受印支晚期至燕山早期构造岩浆活动控制；相关矿化记录显示成矿温度约138.6~221.5℃（与中低温热液特征一致）。\n\n## 网络补充\n\n- 成因表述：有资料称其为“层控碳酸盐岩型（MVT）铅锌矿床”，并将其作为该类型的中国代表，提出“凡口式”成矿模型 [来源](https://lead-zinc-conference.smm.cn/news/104095481)；维基百科同样记为“层控碳酸盐岩型铅锌矿床” [来源](https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF)。\n- 另有资料称其为“沉积-改造型矿床” [来源](https://www.cgsi.cn/bby/ysjs/gds/3721.htm)；学术论文则称其为“超大型层控矿床”“海底热泉喷溢沉积矿床” [来源](http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf)。这些说法与图谱中的“多因复成”“层控层状”可相互参照，但成因命名并不完全统一。\n- 规模与品位：网络资料称凡口是“中国最大的铅锌生产基地”“亚洲最大的铅锌银矿种生产基地之一”；平均含铅4.88%、锌9.77%，合计约14.65%，属国内最富的一档 [来源](https://lead-zinc-conference.smm.cn/news/104095481)。\n\n## 需要说明的差异\n\n知识图谱把凡口的主要类型定为**MVT型、碳酸盐岩容矿层控矿床**；网络资料中还存在“**沉积-改造型**”“**海底热泉喷溢沉积矿床**”等表述。两者并不矛盾，但成因分类名称不同，引用时宜并列说明。\n\n## 来源\n\n- https://lead-zinc-conference.smm.cn/news/104095481\n- https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF\n- https://www.cgsi.cn/bby/ysjs/gds/3721.htm\n- http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 18,
+      "kg_relations": 13,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "矿床简介-实物地质资料信息网",
+          "url": "https://www.cgsi.cn/bby/ysjs/gds/3721.htm"
+        },
+        {
+          "title": "展会新闻 | SMM LZE 2027铅锌产业博览会｜第二十二届铅锌大会",
+          "url": "https://lead-zinc-conference.smm.cn/news/104095481"
+        },
+        {
+          "title": "Crescent Axe - Demon's Souls English Wiki",
+          "url": "http://demonssouls.wikidot.com/crescent-axe"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        },
+        {
+          "title": "凡口超大型铅锌矿床成矿流体的物理特征和地球化学特征",
+          "url": "http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf"
+        }
+      ],
+      "elapsed_s": 11.91,
+      "stats": {
+        "context_chars": 1202,
+        "instances": 3,
+        "kg_context_chars": 1202,
+        "properties": 18,
+        "relations": 13,
+        "terms": [
+          "凡口铅锌矿",
+          "矿床类型",
+          "规模",
+          "矿床",
+          "类型"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "凡口铅锌矿属于什么矿床类型？规模如何？"
+      },
+      "error": ""
+    },
+    {
+      "id": "A3",
+      "group": "A 单跳·属性",
+      "type": "原题",
+      "question": "矿石中主要金属矿物有哪几种？",
+      "focus": "矿物清单完整性",
+      "rubric": "应列出方铅矿、闪锌矿、黄铁矿等主要矿物；漏项扣分",
+      "answer": "## 结论\n\n按知识图谱记录，凡口铅锌矿（碳酸盐岩型 MVT 铅锌矿）的**主要金属矿物**为：**闪锌矿、方铅矿、黄铁矿**；此外矿床中还含有**黄铜矿、毒砂、黝铜矿**。矿区主要金属为**铅、锌**，伴生金属包括**银、镉、锗、镓、锡、镍**。\n\n## 知识图谱依据\n\n1. **原生矿石矿物（碳酸盐岩型 MVT 铅锌矿）**\n   - 金属矿物：闪锌矿、方铅矿、黄铁矿\n   - 脉石矿物：白云石、方解石、重晶石、萤石（不属于金属矿物）\n\n2. **凡口铅锌矿含有矿物**\n   - 黄铁矿、闪锌矿、方铅矿、黄铜矿、毒砂、黝铜矿，类型标注为“金属矿物”\n   - 矿石构造：主要为块状，部分条带状，少量浸染状、角砾状\n   - 矿石结构：细粒他形、自形—半自形、交代、网状交代、条纹状、环带状、乳滴状固溶体分离等\n\n3. **凡口铅锌矿金属组合**\n   - 主要金属：铅、锌\n   - 伴生金属：银、镉、锗、镓、锡、镍\n\n## 网络补充\n\n本次网络检索结果多为游戏矿物资料或一般性矿石分类，未提供针对凡口铅锌矿的可靠补充信息。其中仅一般性提到金属矿物可包括黄铜矿、黄铁矿等[来源](https://baike.baidu.com/item/%E9%87%91%E5%B1%9E%E7%9F%BF%E7%89%A9/5899149)，可作为“金属矿物”概念的旁证，但不能替代知识图谱中凡口铅锌矿的具体记录。\n\n## 来源\n\n- [金属矿物（百度百科）](https://baike.baidu.com/item/%E9%87%91%E5%B1%9E%E7%9F%BF%E7%89%A9/5899149)",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 7,
+      "kg_relations": 3,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "什么是矿石与矿物的产出特征",
+          "url": "https://zhidao.baidu.com/question/54933786.html"
+        },
+        {
+          "title": "矿石和矿物 | TFC Field Guide",
+          "url": "https://terrafirmacraft.github.io/Field-Guide/zh_cn/the_world/ores_and_minerals.html"
+        },
+        {
+          "title": "谁知道矿石有多少种?有什么用途?",
+          "url": "https://zhidao.baidu.com/question/455247825211869605.html"
+        },
+        {
+          "title": "礦石和礦物 | TFC Field Guide",
+          "url": "https://terrafirmacraft.github.io/Field-Guide/zh_hk/the_world/ores_and_minerals.html"
+        },
+        {
+          "title": "金属矿物",
+          "url": "https://baike.baidu.com/item/%E9%87%91%E5%B1%9E%E7%9F%BF%E7%89%A9/5899149"
+        }
+      ],
+      "elapsed_s": 9.64,
+      "stats": {
+        "context_chars": 407,
+        "instances": 3,
+        "kg_context_chars": 407,
+        "properties": 7,
+        "relations": 3,
+        "terms": [
+          "矿石中主要金属矿物有哪几种",
+          "金属矿物",
+          "主要金属",
+          "矿物",
+          "矿石"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "矿石中主要金属矿物有哪几种？ 原生矿石矿物"
+      },
+      "error": ""
+    },
+    {
+      "id": "A4",
+      "group": "A 单跳·属性",
+      "type": "原题",
+      "question": "设计年生产能力是多少万吨？",
+      "focus": "数值属性与单位",
+      "rubric": "应给出具体数值与单位；无单位扣分",
+      "answer": "## 结论\n\n按知识图谱记录，凡口铅锌矿的**年生产能力为 150 万 t**，另有“生产能力 100 万 t/a 以上”的表述。网络资料从另一个角度给出了生产能力：2009 年起形成**日处理铅锌矿石 5500 吨、年产 18 万吨铅锌金属量**的生产能力。需要注意，150 万 t 指矿石（采选）能力；18 万 t 指铅锌金属量，两者统计对象不同，不能直接比较。\n\n## 知识图谱依据\n\n- 凡口铅锌矿（矿区）属性：**年生产能力 150 万 t**\n- 同一实体另有属性：**生产能力 100 万 t/a 以上**（图谱中以 100、101、102、103、104、105 万 t/a 以上的多条记录重复出现）\n- 还有一条属性记录为“近千万吨：年采选能力”\n- 相关制约因素：图谱记载“采场跨度小导致采场生产能力不足”\n- 采矿方法方面的采场能力指标（供参考）：\n  - VCR 法：采场生产能力 300–400 t/d\n  - 盘区机械化上向水平中深孔分层充填法：220–270 t/d\n  - 双分段凿岩嗣后充填法：矿块生产能力 300–400 t/d\n  - 超常规采场：200.1–217.9 t/d\n\n## 网络补充（交叉验证）\n\n- 凡口铅锌矿 1958 年建矿，1968 年投产；1984 年形成日处理 3000 t、年产 12 万 t 铅锌金属量；1992 年完成日处理 4500 t、年产 15 万 t 金属量改造；**2009 年起形成日处理 5500 t、年产 18 万 t 铅锌金属量**的生产能力 [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- 维基百科记载“目前年产金属（铅、锌）达 15 万吨” [来源](https://zh.wikipedia.org/wiki/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF)\n- 矿区位于广东省韶关市仁化县，矿区面积约 6.07 km² [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n\n## 说明\n\n- 知识图谱的“150 万 t/a”与网络“5500 t/d”在数量级上基本吻合（5500 t/d 按 300 天计约 165 万 t/a），但网络资料没有直接给出“设计年生产能力多少万吨矿石”的明确数值，因此无法完全确认二者是否为同一统计范围。\n- 若需“设计（核定）矿石年产量”的正式数值，建议进一步查阅矿山设计文件或年检报告；现有两类证据只能给出上述范围。\n\n## 来源\n\n- [凡口铅锌矿_百度百科](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- [凡口铅锌矿_维基百科](https://zh.wikipedia.org/wiki/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF)",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 86,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿_百度百科",
+          "url": "https://baike.baidu.hk/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/凡口铅锌矿/7151794"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        },
+        {
+          "title": "凡口铅锌矿_360百科",
+          "url": "https://baike.so.com/doc/6594165-6807947.html"
+        }
+      ],
+      "elapsed_s": 8.67,
+      "stats": {
+        "context_chars": 2870,
+        "instances": 7,
+        "kg_context_chars": 2870,
+        "properties": 86,
+        "relations": 23,
+        "terms": [
+          "设计年生产能力是",
+          "万吨",
+          "年生产能力",
+          "生产能力"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "设计年生产能力是多少万吨？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "A5",
+      "group": "A 单跳·属性",
+      "type": "原题",
+      "question": "铅、锌品位大约是多少？",
+      "focus": "数值精度",
+      "rubric": "应给出Pb、Zn品位数值；模糊表述扣分",
+      "answer": "**结论**：凡口铅锌矿原矿品位大致为 **Pb 约 5.25%、Zn 约 9.53%，Pb+Zn 约 15%**；知识图谱中另记录有 **Pb 6.5%、Zn 12.57%** 一组数据，可能是不同矿段、不同统计口径或不同资料来源的数值。\n\n**知识图谱依据**\n- 平均品位：Pb **5.25%**、Zn **9.53%**，并明确记录“Pb+Zn 约 15%”“品位 ≥15%”“品位 15wt%”。\n- 另有单列数据：Pb **6.5%**、Zn **12.57%**。\n- 总体描述为“Pb、Zn、S 品位高，富含 Ag、Ga、Ge 等有价元素”；Ag 记录为 **103～104 g/t**。\n- 按矿区配比开采资料，矿石 Pb+Zn 平均 **11.35%**、S 平均 **32.93%**，并存在“北贫南富、上富下贫”的品位变化规律。\n\n**网络补充**\n- 网络资料称凡口铅锌矿“资源丰富，品位高，储量大”，但未给出具体原矿品位数字：[来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- 有资料将凡口列为品位较富的典型铅锌矿床，并给出 `w(Pb+Zn)>7%` 的类别性描述，可作为“高品位”的旁证，但不是凡口的具体平均品位：[来源](http://www.ynmining.com/content?3362.html=)\n- 选矿文献中的 Pb 12.77%、Zn 32.91% 等数字属于**铅锌硫混合精矿或选矿产品指标**，不能当作原矿品位使用：[来源](https://html.rhhz.net/YSJSYKXGC/html/201502020.htm)\n\n**来源**\n- [凡口铅锌矿百科](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- [铅锌矿选矿工艺汇总](http://www.ynmining.com/content?3362.html=)\n- [凡口铅锌矿铅锌硫混合精矿分离试验研究](https://html.rhhz.net/YSJSYKXGC/html/201502020.htm)",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 32,
+      "kg_relations": 16,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "铅锌矿选矿工艺、药剂及设备研究进展 - 矿产保护与利用",
+          "url": "http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2023.05.016.pdf"
+        },
+        {
+          "title": "凡口铅锌矿铅锌硫混合精矿分离试验研究",
+          "url": "https://html.rhhz.net/YSJSYKXGC/html/201502020.htm"
+        },
+        {
+          "title": "铅锌矿分布及概述,全球铅锌矿资源分布,中国铅锌矿产区详情及分布图",
+          "url": "https://www.88cc88.com/distribution/show-40.html"
+        },
+        {
+          "title": "铅锌矿选矿工艺汇总，真的太全面了！ - 云南矿业",
+          "url": "http://www.ynmining.com/content?3362.html="
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        }
+      ],
+      "elapsed_s": 8.32,
+      "stats": {
+        "context_chars": 1307,
+        "instances": 3,
+        "kg_context_chars": 1307,
+        "properties": 32,
+        "relations": 16,
+        "terms": [
+          "锌品位大约是",
+          "品位"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "铅、锌品位大约是多少？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "B1",
+      "group": "B 单跳·关系",
+      "type": "原题",
+      "question": "F3 断层控制了哪些矿体？",
+      "focus": "一对多关系检索",
+      "rubric": "F3→矿体清单；数量与图谱一致",
+      "answer": "## 结论\n\n知识图谱显示：**F3 断层是凡口铅锌矿的主要容矿断裂，控制矿量超过 50%**。不过，图谱没有直接给出“F3→某个具体矿体”的逐条关系，只记录 F3 发育于凡口矿区并控制凡口铅锌矿；凡口铅锌矿包含 209a、214a、217a、Ⅱ类矿体和顶底柱矿体等。因此，比较稳妥的表述是：**F3 是凡口铅锌矿的主控容矿断裂，控制该矿区主要矿体，但具体到 209a、214a、217a 等矿体是否由 F3 直接控制，图谱尚未逐条建立关系，需要结合矿山地质资料进一步核实。**\n\n## 知识图谱依据\n\n- **F3 的构造属性**：F3 属于二级逆冲断层，性质为压扭性，走向为北东向或北北东向，走向延伸稳定，长度约 2000 m，倾角局部 60°–70°。\n- **F3 的控矿作用**：图谱明确记录 F3 的“功能”为**主要容矿断裂**，“F3 控制矿量”为 **>50%**。\n- **空间关系**：F3 断层发育于凡口铅锌矿矿区；F2、F3、F4…F10 等断层共同控制凡口铅锌矿。\n- **相关矿体**：凡口铅锌矿包含 209a 矿体、214a 矿体、217a 矿体、Ⅱ类矿体和顶底柱矿体等。图谱还记录：泥盆系相关含矿地层中含 F3 断层分支，局部矿岩结构破碎，并控制顶底柱矿体结构。\n- **成矿流体指示**：沿 F3 断裂，Pb/Zn 比值随远离断裂逐渐升高，说明 F3 与成矿流体运移密切相关。\n\n## 网络补充\n\n本次网络检索到的 F3 断层分别属于桂西北高龙金矿、陕西青山金矿、陕西夏家店金钒矿、贵州泥堡金矿和贵州赵家院铅锌矿等，**均不是凡口铅锌矿的 F3 断层**，不能用来补充回答凡口 F3 控制的具体矿体。因此，网络检索未提供可用的凡口 F3 控矿信息。\n\n## 来源（网络链接，均非凡口铅锌矿 F3）\n\n- [桂西北高龙金矿床的控矿构造](https://journal.geomech.ac.cn/cn/article/pdf/preview/e600363e-8090-4631-aea8-8d1a602f2248.pdf)\n- [陕西青山金矿床控矿因素及成因分析](https://xbzrkx.cdut.edu.cn/cn/article/pdf/preview/1e7b91b8-b9d5-45cf-87cb-21cdfe5e2f80.pdf)\n- [陕西夏家店金钒矿床特征与控矿因素分析](https://xbdz.net.cn/cn/article/pdf/preview/20110211.pdf)\n- [贵州泥堡金矿床流体包裹体和稳定同位素研究](https://html.rhhz.net/ysxb/20161110.htm)\n- [贵州省赫章县赵家院铅锌矿矿业权出让收益计算](https://zrzy.guizhou.gov.cn/wzgb/zwgk/zdlyxxgk/kczybhjd/kczycl/202203/P020211222420465886931.pdf)",
+      "evidence_total": 10,
+      "kg_instances": 5,
+      "kg_properties": 46,
+      "kg_relations": 16,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "桂西北高龙金矿床的控矿构造 - 地质力学学报",
+          "url": "https://journal.geomech.ac.cn/cn/article/pdf/preview/e600363e-8090-4631-aea8-8d1a602f2248.pdf"
+        },
+        {
+          "title": "陕西青山金矿床控矿因素及成因分析",
+          "url": "https://xbzrkx.cdut.edu.cn/cn/article/pdf/preview/1e7b91b8-b9d5-45cf-87cb-21cdfe5e2f80.pdf"
+        },
+        {
+          "title": "陕西夏家店金钒矿床特征与控矿因素分析",
+          "url": "https://xbdz.net.cn/cn/article/pdf/preview/20110211.pdf"
+        },
+        {
+          "title": "贵州泥堡金矿床的流体包裹体和稳定同位素地球化学研究及其矿床成因意义",
+          "url": "https://html.rhhz.net/ysxb/20161110.htm"
+        },
+        {
+          "title": "关于申请贵州省赫章县珠市乡赵家院铅锌矿矿业权出让收益计算结果",
+          "url": "https://zrzy.guizhou.gov.cn/wzgb/zwgk/zdlyxxgk/kczybhjd/kczycl/202203/P020211222420465886931.pdf"
+        }
+      ],
+      "elapsed_s": 13.45,
+      "stats": {
+        "context_chars": 1483,
+        "instances": 5,
+        "kg_context_chars": 1483,
+        "properties": 46,
+        "relations": 16,
+        "terms": [
+          "F3",
+          "断层控制",
+          "矿体",
+          "F3 断层",
+          "断层",
+          "控制"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "F3 断层控制了哪些矿体？"
+      },
+      "error": ""
+    },
+    {
+      "id": "B2",
+      "group": "B 单跳·关系",
+      "type": "原题",
+      "question": "主要采用哪些采矿方法？",
+      "focus": "关系枚举完整性",
+      "rubric": "应列出主要采矿方法；遗漏主要方法扣分",
+      "answer": "## 结论\n知识图谱显示，凡口铅锌矿采用的采矿方法不止一种，主体是**盘区机械化上向水平分层充填采矿法（含中深孔、浅孔变型）**，同时应用**VCR法（大直径深孔崩矿采矿法）**、**超大空场采矿法**，以及**分条式浅孔落矿、双分段凿岩嗣后充填、台车上向中深孔机械化分层（段）开采**等方法。\n\n## 知识图谱依据\n**1. 矿区属性中直接记录的采矿方法**\n- 机械化上向水平分层充填采矿法\n- 盘区机械化上向水平分层充填采矿法\n- 超大空场采矿法、VCR法\n\n**2. 矿区“uses（采用）”关系列出的方法**\n- VCR法\n- 常规盘区机械化充填法\n- 盘区机械化上向水平中深孔分层充填法\n- 盘区机械化上向水平浅孔分层充填法\n- 盘区机械化中深孔超常规采矿法\n- 超大空场采矿法\n\n**3. 矿区“used_in（被用于）”关系涉及的方法**\n- 分条式浅孔落矿采矿法\n- 双分段凿岩嗣后充填采矿法\n- 台车上向中深孔机械化分层（段）开采法\n- 大直径深孔崩矿采矿法（VCR法）\n- 盘区机械化中深孔上向分层充填采矿法\n- 难采（顶底柱）机械化中深孔分层充填采矿法\n\n**4. 具体采场实例佐证**\n- VCR法采场：N2#VCR采场（-455m 水平）、Sh-500mN2-8采场（空场 17m×72m×39m）、Sh-550mS9-10-8采场（空场 17~30m×50m×26m）。\n- 盘区机械化中深孔超常规采矿法采场：Sh-550m209#N、Sh-550mN6-7#、Shn-500m209#S，均位于 -500/-550m 水平，2018 年下半年起试验，沿矿体走向布置、平均宽度约 15m、回采高度大于 9m。\n\n## 网络补充\n本次网络检索结果主要涉及铅的冶炼流程、西藏智汇矿业等外部信息，没有涉及凡口铅锌矿采矿方法的有效内容，因此无法对上述方法进行交叉验证或补充。\n\n## 来源（网络链接）\n- [铅（百度百科）](https://baike.baidu.com/item/%E9%93%85/2141563)\n- [铅（维基百科）](https://zh.wikipedia.org/zh-hans/%E9%93%85)\n- [智汇矿业相关报道（investing.com）](https://cn.investing.com/news/stock-market-news/article-2767381)\n\n如需进一步区分各方法的适用条件、采场参数或演变时间，可换一种更具体的问法。",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 57,
+      "kg_relations": 18,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "铅（金属元素）",
+          "url": "https://baike.baidu.com/item/%E9%93%85/2141563"
+        },
+        {
+          "title": "铅 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-hans/%E9%93%85"
+        },
+        {
+          "title": "新股消息 | 智汇矿业递表港交所主板 锌精矿平均年产量在西藏排名第二 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-2767381"
+        },
+        {
+          "title": "新股消息 | 智汇矿业通过港交所聆讯 公司地下矿场的总矿石储量达1062.3万吨 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3114686"
+        },
+        {
+          "title": "新股前瞻|智汇矿业二次递表：凭矿“吃饭”，毛利率维持在30%-40% 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3045404"
+        }
+      ],
+      "elapsed_s": 9.77,
+      "stats": {
+        "context_chars": 2013,
+        "instances": 7,
+        "kg_context_chars": 2013,
+        "properties": 57,
+        "relations": 18,
+        "terms": [
+          "主要",
+          "采矿方法",
+          "方法"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "主要采用哪些采矿方法？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "B3",
+      "group": "B 单跳·关系",
+      "type": "原题",
+      "question": "VCR 法用在哪些采场？",
+      "focus": "反向关系检索",
+      "rubric": "应列出使用VCR法的采场名称；与图谱一致",
+      "answer": "## 结论\n\n知识图谱中**明确标注采用 VCR 法的采场**有 3 个：**N2#VCR 采场、Sh-500mN2-8 采场、Sh-550mS9-10-8 采场**；此外，图谱还记录了 **VCR 法试验采场（6 个）**，以及以 VCR 法采场、大直径深孔采场为主的采场类型构成。网络资料可交叉印证：凡口铅锌矿于 1982 年试验成功 VCR 法，并曾广泛应用，但后续因适用条件受限已停用。\n\n## 知识图谱依据\n\n**1. 明确标注“采矿方法：VCR法”的采场**\n\n| 采场 | 位置 | 主要参数 |\n|---|---|---|\n| N2#VCR 采场 | -455m 水平 | 上部硐室高 3.2m，空场宽 17.2m、长 72m，锚注支护 |\n| Sh-500mN2-8 采场 | -500m 水平 | 空场宽 17m、长 72m、高 39m，岩壁暴露面积 9390 m² |\n| Sh-550mS9-10-8 采场 | -550m 水平 | 空场宽 17~30m、长 50m、高 26m，岩壁暴露面积 6100 m² |\n\n**2. 试验采场与采场类型**\n\n- VCR 法试验采场：图谱记 **6 个**，采场生产能力 733~1000 t/d，综合生产能力 300.6~304 t/d，回采矿石量 20 万 t；效率为普通充填法的 3 倍，成本为其 1/3~1/2。\n- 凡口铅锌矿属性另记“**4 个：试验采场**”，与上述“6 个”说法不完全一致，图谱未说明两者的统计范围，宜按不同批次或不同统计范围理解。\n- 矿山采场类型构成：VCR 法采场、大直径深孔采场为主，另有顶底柱采场（断面小）、间柱采场，且间柱、顶底柱、边远矿体、残矿占比提高。\n- VCR 法采场的一般布置参数：宽 8~10m、高 40~50m，垂直于矿体布置，结构为上部凿岩硐室 + 底部拉底巷（层）；适用急倾斜中厚以上、形态规整、矿岩均稳固的矿体。\n- VCR 大爆破采场：年采矿石量约 45 万 t，冒落最频繁，原因包括构造带、边帮超欠采、矿体破碎含黄铁矿及断层、渗水降低粘结力等。\n\n**3. 图谱中其他采场（未标注采矿方法）**\n\nSh-550m209#N、Sh-550mN6-7#、Sh-550m盘区209#N、Sh-600m、Shn-455m、Shn-500m209#S 等在图谱中仅标为“采样区域/采场”，**未标注采用 VCR 法**，不宜直接归入。\n\n## 网络补充\n\n- 凡口铅锌矿广泛采用 VCR 法（垂直漏斗后退式），利用上部凿岩硐室打下向深孔爆破，依靠崩落矿石自重运搬，具有工艺简单、生产能力大、通风条件好等优点。[来源](https://m.hjgdrill.com/displaynews.html?id=6323645758227264)\n- VCR 法在凡口得到创新发展，如采场拉槽、微差爆破、侧向爆破等。[来源](https://baike.baidu.com/item/%E9%98%B6%E6%AE%B5%E5%87%BF%E5%B2%A9%E9%98%B6%E6%AE%B5%E7%9F%BF%E6%88%BF%E6%B3%95/4398429)\n- 凡口于 1982 年试验成功 VCR 法；该法要求矿体倾角 75°~80° 以上、厚大规整、矿岩稳固，实际适用矿体很少，且存在大块多、漏斗卡结、超爆超采、两帮充填体塌落等问题，**2005 年已停用**。[来源](https://patents.google.com/patent/CN101328809A/zh)\n- 凡口使用 VCR 法时采用 ROCK306 或 CD360 潜孔钻机打垂直或倾斜深孔，孔径 165mm、孔深约 35m、孔间距约 3m。[来源](http://www.chinaminingmagazine.com/cn/article/pdf/preview/e399525f-f6f9-4d55-96cf-b99aee715531.pdf)\n\n> 说明：有网络资料提到“凡口公开的 Sh-600m 采场宽 20 米”，而图谱中 Sh-600m 采场未标注采矿方法、也无宽度属性，二者无法直接对应，此处不作判定。[来源](https://www.xinhaimining.com.cn/news_14_1818.html)",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 61,
+      "kg_relations": 19,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "空场采矿法简介——黑金刚矿业资讯",
+          "url": "https://m.hjgdrill.com/displaynews.html?id=6323645758227264"
+        },
+        {
+          "title": "阶段凿岩阶段矿房法_百度百科",
+          "url": "https://baike.baidu.com/item/%E9%98%B6%E6%AE%B5%E5%87%BF%E5%B2%A9%E9%98%B6%E6%AE%B5%E7%9F%BF%E6%88%BF%E6%B3%95/4398429"
+        },
+        {
+          "title": "铅锌矿充填法怎么选：地质条件定方法，采场参数定成败",
+          "url": "https://www.xinhaimining.com.cn/news_14_1818.html"
+        },
+        {
+          "title": "CN101328809A - 无底柱深孔后退式采矿方法 - Google Patents",
+          "url": "https://patents.google.com/patent/CN101328809A/zh"
+        },
+        {
+          "title": "提高坚硬致密矿岩中大直径深孔侧向崩矿质量的分析 - 中国矿业",
+          "url": "http://www.chinaminingmagazine.com/cn/article/pdf/preview/e399525f-f6f9-4d55-96cf-b99aee715531.pdf"
+        }
+      ],
+      "elapsed_s": 16.68,
+      "stats": {
+        "context_chars": 2108,
+        "instances": 7,
+        "kg_context_chars": 2108,
+        "properties": 61,
+        "relations": 19,
+        "terms": [
+          "VCR",
+          "采场"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "VCR 法用在哪些采场？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "B4",
+      "group": "B 单跳·关系",
+      "type": "原题",
+      "question": "分为哪几个矿段？",
+      "focus": "实体集合枚举",
+      "rubric": "应列出矿段名称（以图谱为准）；漏项扣分",
+      "answer": "## 结论\n\n知识图谱中**没有明确记录凡口铅锌矿的矿段划分**，只记录了矿体编号（209a、214a、217a）和“主矿段”这一属性标签。网络资料则显示，凡口铅锌矿的矿段划分至少涉及**金星岭、狮岭（狮子岭）、曲塘**等，并出现“金星岭—狮岭—东矿带”的表述。两者不能完全对应，建议以矿山最新地质资料为准。\n\n## 知识图谱依据\n\n- 图谱中凡口铅锌矿的属性包含“18 万 t 铅锌金属: **主矿段**”，但没有说明“主矿段”具体对应哪个矿段。\n- 图谱记录了凡口铅锌矿所含的矿体：**209a 矿体、214a 矿体、217a 矿体**，但没有建立矿体与矿段之间的隶属关系。\n- 图谱记录的相关构造为 F3 断层、F102 断层、F203 断裂等，也不涉及矿段名称。\n\n因此，仅凭知识图谱无法给出完整的矿段清单。\n\n## 网络补充\n\n- 一篇成矿流体研究论文在讨论包裹体温度分布时，按**金星岭矿段、曲塘矿段、狮子岭矿段**分别列图说明，这是网络资料中最直接的矿段划分表述 [来源](http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf)。\n- 凡口铅锌矿岩心及标本资料提到“**金星岭—狮岭—东矿带**南段”一带是重要含富矿层位，说明狮岭（狮子岭）与金星岭同属矿区重要地段 [来源](https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160)。\n- 需要说明：上述名称出现在不同年份、不同目的的文献中，“狮子岭”与“狮岭”是否指同一矿段、是否还有“东矿带”等其他分矿段，现有证据不足以判定。\n\n## 来源（网络链接）\n\n- http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf\n- https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160\n\n如需准确的矿段划分及其范围，建议查阅凡口铅锌矿最新地质勘探报告或采矿设计资料；也可以换一种问法，例如询问“209a、214a、217a 矿体分别位于哪个矿段”。",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 71,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "1我国铅锌矿产资源特征譬蓑拿羹",
+          "url": "https://static.cnfeol.com/chart/manual/08/1024/200810241527273511.pdf"
+        },
+        {
+          "title": "实物资料——广东省韶关市凡口铅锌矿岩心及标本",
+          "url": "https://www.cgsi.cn/CGSIBiz/Project_View.aspx?ProjectID=000160"
+        },
+        {
+          "title": "凡口超大型铅锌矿床成矿流体的物理特征和地球化学特征",
+          "url": "http://www.earth-science.net/fileDQKX/journal/article/dqkxzx/2000/4/966.pdf"
+        },
+        {
+          "title": "凡口铅锌矿选矿厂_鑫海矿业",
+          "url": "https://www.ytxinhai.com/newp/259.html"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        }
+      ],
+      "elapsed_s": 6.91,
+      "stats": {
+        "context_chars": 2163,
+        "instances": 3,
+        "kg_context_chars": 2163,
+        "properties": 71,
+        "relations": 23,
+        "terms": [
+          "分为哪几个矿段"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "分为哪几个矿段？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "B5",
+      "group": "B 单跳·关系",
+      "type": "原题",
+      "question": "选矿流程包括哪些主要作业？",
+      "focus": "流程类关系",
+      "rubric": "应列出破碎、磨矿、浮选等主要作业；顺序合理",
+      "answer": "## 结论\n选矿流程通常可归纳为三大类主要作业：**准备作业、选别作业、产品处理作业**。其中，准备作业以破碎、磨矿为主，选别作业以浮选等方法为主，产品处理作业包括脱水等环节。\n\n## 知识图谱依据\n现有知识图谱主要记录凡口铅锌矿的矿床、矿石类型和产品信息，**未直接覆盖“选矿流程包括哪些作业”这一工艺分类**。可参考的相关信息有：\n- 凡口铅锌矿主要产品包括：铅精矿、锌精矿、铅锌混合精矿、硫精矿；\n- 混合矿石包括铅锌黄铁矿矿石。\n\n这些信息说明矿石经选别后形成多种精矿产品，但图谱中没有破碎、磨矿、浮选、脱水等作业环节的明确记录。\n\n## 网络补充\n- 百度百科“选矿流程”将选矿流程划分为：**准备作业、选别作业、产品处理作业**，并附流程图 [来源](https://baike.baidu.com/item/%E9%80%89%E7%9F%BF%E6%B5%81%E7%A8%8B/6711911)。\n- SRK Consulting 在选矿厂流程设计中指出，其专长包括**粉碎（破碎和磨矿）、浮选、浸出和脱水**等，可作为准备作业、选别作业和产品处理作业的具体环节参考 [来源](https://www.srk.com/zh/%E6%9C%8D%E5%8A%A1/%E9%80%89%E7%9F%BF%E5%8E%82%E6%B5%81%E7%A8%8B%E8%AE%BE%E8%AE%A1)。\n- 锂辉石选矿资料提到浮选、重介质法、手选法及联合工艺等选别方法，说明选别作业会随矿石性质不同而采用不同方法 [来源](https://html.rhhz.net/KCBHYLY/html/e4589445-9f36-4131-b79b-2c19f2305e4a.htm)。\n- 某锂矿浮选工艺案例中提到磨矿筛分闭路流程，可作为“磨矿—筛分”准备作业的实例 [来源](https://www.ytxinhai.com/liks/3010.html)。\n\n## 来源\n- [百度百科：选矿流程](https://baike.baidu.com/item/%E9%80%89%E7%9F%BF%E6%B5%81%E7%A8%8B/6711911)\n- [SRK：选矿厂流程设计](https://www.srk.com/zh/%E6%9C%8D%E5%8A%A1/%E9%80%89%E7%9F%BF%E5%8E%82%E6%B5%81%E7%A8%8B%E8%AE%BE%E8%AE%A1)\n- [锂辉石选矿技术现状及展望](https://html.rhhz.net/KCBHYLY/html/e4589445-9f36-4131-b79b-2c19f2305e4a.htm)\n- [某锂矿浮选工艺流程案例](https://www.ytxinhai.com/liks/3010.html)",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 36,
+      "kg_relations": 16,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "选矿厂流程设计 | SRK Consulting",
+          "url": "https://www.srk.com/zh/%E6%9C%8D%E5%8A%A1/%E9%80%89%E7%9F%BF%E5%8E%82%E6%B5%81%E7%A8%8B%E8%AE%BE%E8%AE%A1"
+        },
+        {
+          "title": "选矿流程",
+          "url": "https://baike.baidu.com/item/%E9%80%89%E7%9F%BF%E6%B5%81%E7%A8%8B/6711911"
+        },
+        {
+          "title": "锂辉石选矿技术现状及展望",
+          "url": "https://html.rhhz.net/KCBHYLY/html/e4589445-9f36-4131-b79b-2c19f2305e4a.htm"
+        },
+        {
+          "title": "【锂矿选矿】解读某锂矿浮选工艺流程！ - 鑫海矿业",
+          "url": "https://www.ytxinhai.com/liks/3010.html"
+        },
+        {
+          "title": "辉绿岩制砂工艺流程/辉绿岩制砂设备厂家DQ54 - 环卫车辆 - 环卫科技网",
+          "url": "https://www.cn-hw.net/invest/201705/03/102.html"
+        }
+      ],
+      "elapsed_s": 9.54,
+      "stats": {
+        "context_chars": 1300,
+        "instances": 3,
+        "kg_context_chars": 1300,
+        "properties": 36,
+        "relations": 16,
+        "terms": [
+          "选矿流程包括",
+          "主要作业",
+          "包括"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "选矿流程包括哪些主要作业？ 辉绿岩"
+      },
+      "error": ""
+    },
+    {
+      "id": "C1",
+      "group": "C 多跳",
+      "type": "原题",
+      "question": "F3 断层控制的主要矿体，采用什么采矿方法？",
+      "focus": "两跳：断层→矿体→方法",
+      "rubric": "需两步推理；只答一半记一半分",
+      "answer": "## 结论\nF3 断层是凡口铅锌矿的主要容矿断裂，控制矿量超过 50%；它控制的矿体主要采用 **VCR 法（垂直漏斗后退式阶段崩矿法，又称 FDQ 法）** 回采；局部采场还采用 **盘区机械化中深孔超常规采矿法** 作为补充或试验方案。\n\n## 知识图谱依据\n- **F3 断层与矿体的关系**：图谱记录 F3 断层（性质为压扭性、走向延伸稳定，走向北东向或北北东向，倾角局部 60°–70°）发育于凡口铅锌矿，并“控制”该矿床；F2—F10 一组等间距、长 ~2000 m 的二级逆冲断层被标为主要容矿断裂，其中 **F3 控制矿量 >50%**。\n- **矿床级采矿方法**：凡口铅锌矿属性中“采矿方法”记录为 **VCR 爆破方法**。\n- **采场实例**：\n  - N2#VCR 采场（-455 m 水平）：VCR 法，空场宽 17.2 m、长 72 m，上部硐室高 3.2 m，锚注支护；\n  - Sh-500mN2-8 采场：VCR 法，空场宽 17 m、长 72 m、高 39 m，岩壁暴露面积 9390 m²；\n  - Sh-550m209#N 采场：盘区机械化中深孔超常规采矿法，沿矿体走向布置，平均宽 15 m（最宽 22 m），回采高度 >9 m，双硐室布置，2018 年下半年起试验。\n- 此外，图谱记录矿体形态为脉状、似层状、层状，局部受褶皱控制加厚，受断控和层控双重控制，这与 VCR 法适用于中厚—厚大矿体的条件相符。\n\n## 网络补充\n- 凡口矿采用 V.C.R 法（惯称 FDQ 法）的结构参数为：阶段高度 40 m，采场长度即矿体厚度、宽度 8 m，不留底柱，底部人工漏斗结构高 6 m、底部空间高 8 m，出矿进路间距 8 m，上部硐室高 3 m；其特点是凿岩、装药均在上部硐室作业，安全高效 [来源](https://patents.google.com/patent/CN101328809B/zh)。\n- 同一资料指出，该采区主要控矿断裂为 NNE 向 F3（倾向东）与 NE 向 F102（倾向西），二者均为平行右移逆断层，破碎带宽 0.5–1.5 m；**sh7a 矿体依附于 F3 断层上盘**，规模相对较小、形态单一但连续性较差 [来源](https://patents.google.com/patent/CN101328809B/zh)。\n- 需要注意：关于 F3 的倾角，知识图谱记录为“局部 60°–70°”，网络资料显示为“70°–80°”，两处数据不一致，此处按原始记录并列，不作判定。其余检索结果涉及云南田房锡矿、文沧铜矿、泰安岩盐矿等地的同名 F3 断层，与凡口矿无关，未予采信。\n\n## 来源\n- [CN101328809B 无底柱深孔后退式采矿方法](https://patents.google.com/patent/CN101328809B/zh)",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 61,
+      "kg_relations": 18,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "CN101328809B - 无底柱深孔后退式采矿方法 - Google Patents",
+          "url": "https://patents.google.com/patent/CN101328809B/zh"
+        },
+        {
+          "title": "金平福源矿业有限公司田房锡矿采矿权出让收益评估报告",
+          "url": "https://dnr.yn.gov.cn/uploadfile/s58/2023/1010/20231010053741406.pdf"
+        },
+        {
+          "title": "(云南省)昌宁盛鼎矿业有限公司大田坝文沧铜矿采矿权出让收益评估报告",
+          "url": "https://www.baoshan.gov.cn/virtual_attach_file.vsb?afc=ALml1YL77bn7rkUmm9sLl-aLRQknRUNiLl-sM7WRUzW7oll0gihFp2hmCIa0L1yYn1h2MYysMz9YMmAfnmvZMm6kLmfVMRA7M4nkMm-PnlMFM4LYL4CsoR6FLz6VU8M2gjfNQmOebX1LbqEfbbJpEpYobb3Bbg1qbXYWEQtUbCIObC3ZbqSjbbSabQD6bXqdbKHjEQovbb3BEC_dbb3BbXDRbC_EEHEXbXSDbbJHEH37bgYabw%2FTbQ2HgjfNQmOeCjM4vtiEQtiw6swYLR-YgDTJQty0L4l4L1ybM4lDM4N8gtA8pUTcc"
+        },
+        {
+          "title": "[PDF] 泰安市岱岳区DM4 块段岩盐矿采矿权出让收益评估报告",
+          "url": "http://zrzyj.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=c566001d1dad494fb8fa9f0f48f98569.pdf"
+        },
+        {
+          "title": "煤矿开采激发应力波扰动下逆冲断层失稳机理 - 煤田地质与勘探",
+          "url": "https://www.mtdzykt.com/cn/article/pdf/preview/10.12363/issn.1001-1986.24.03.0207.pdf"
+        }
+      ],
+      "elapsed_s": 12.55,
+      "stats": {
+        "context_chars": 1889,
+        "instances": 7,
+        "kg_context_chars": 1889,
+        "properties": 61,
+        "relations": 18,
+        "terms": [
+          "F3",
+          "断层控制",
+          "主要矿体",
+          "采矿方法",
+          "F3 断层",
+          "断层",
+          "方法",
+          "控制"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "F3 断层控制的主要矿体，采用什么采矿方法？"
+      },
+      "error": ""
+    },
+    {
+      "id": "C2",
+      "group": "C 多跳",
+      "type": "原题",
+      "question": "使用 VCR 法的采场属于哪个矿段？赋存什么地层？",
+      "focus": "三跳：采场→矿段→地层",
+      "rubric": "需矿段+地层两级；任一环缺失扣分",
+      "answer": "## 结论\n\n1. **矿段归属**：现有知识图谱**没有直接记录“VCR采场属于哪个矿段”**。图谱只表明这些 VCR 采场位于凡口铅锌矿，并给出了标高位置（-455m、-500m、-550m 等），属于深部采场；图谱中没有“矿段”这一层级与采场的对应关系。\n2. **赋存地层**：凡口铅锌矿（含其 VCR 采场赋存部位）主要赋存于**泥盆系—石炭系含矿地层**，具体为**泥盆系中统东岗岭组上亚组灰岩（D₂dᵇ）**；矿区含矿层位还涉及上泥盆统天子岭组下亚组、二叠系、寒武系和泥盆系，上覆地层为泥盆系、石炭系、二叠系。\n\n## 知识图谱依据\n\n**采场与位置**\n- N2#VCR采场：VCR 法，位于 **-455m 水平**，空场宽 17.2m、长 72m，锚注支护，`located_in` 凡口铅锌矿。\n- Sh-500mN2-8采场：VCR 法，空场 17m×72m×39m，岩壁暴露面积 9390 m²。\n- Sh-550mS9-10-8采场：VCR 法，空场宽 17~30m、长 50m、高 26m，岩壁暴露面积 6100 m²。\n- 图谱还记录凡口“开采深度：含 -600m 水平采场”，以及“采场类型：间柱采场为主，顶底柱、边远矿体、残矿占比提高”，可佐证 VCR 采场处于深部开采范围。\n\n**地层**\n- 凡口铅锌矿 `赋存于` 泥盆系—石炭系含矿地层。\n- 凡口铅锌矿 `赋存于` 泥盆系中统东岗岭组上亚组灰岩（D₂dᵇ）。\n- 凡口铅锌矿 `contain` 上泥盆统天子岭组下亚组、二叠系、寒武系、泥盆系。\n- 上覆地层：泥盆系、石炭系、二叠系；地层出露：古生代寒武系、石炭系、泥盆系、二叠系。\n\n**说明**：采场编号前缀“Sh-”（如 Sh-500m、Sh-550m）与图谱中“狮岭南深部含矿地层”同时存在，但图谱**并未建立“采场—矿段”的直接关系**，因此不能据此判定这些采场属于狮岭南矿段，需补充矿段划分资料才能确认。\n\n## 网络补充\n\n网络资料仅能交叉验证凡口铅锌矿的基本背景：位于广东省韶关市仁化县，采矿采用大直径深孔采矿法、盘区机械化中深孔采矿法等先进工艺，但未提供 VCR 采场的矿段归属或赋存地层的具体划分 [来源](https://baike.baidu.hk/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)。\n\n## 来源\n- [凡口铅锌矿_百度百科](https://baike.baidu.hk/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n\n如需确认“矿段”级别归属，建议换一种问法，例如询问“狮岭南矿段有哪些采场”“凡口深部矿段划分”。",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 62,
+      "kg_relations": 18,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿_百度百科",
+          "url": "https://baike.baidu.hk/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "VCR采矿法在五龙沟金矿的应用 - 黄金",
+          "url": "https://hj.chncgri.cn/cn/article/pdf/preview/10.11792/hj20170308.pdf"
+        },
+        {
+          "title": "西北地质",
+          "url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2023098.pdf"
+        },
+        {
+          "title": "分段空场胶结充填采矿法在某铅锌矿应用的可行性分析 - 黄金",
+          "url": "https://hj.chncgri.cn/cn/article/pdf/preview/10.11792/hj20170409.pdf"
+        },
+        {
+          "title": "广东韶关乐昌铅锌矿土壤重金属污染特征及评价 - 矿物岩石",
+          "url": "https://kwys.cdut.edu.cn/cn/article/pdf/preview/10.19719/j.cnki.1001-6872.2022.03.12.pdf"
+        }
+      ],
+      "elapsed_s": 10.82,
+      "stats": {
+        "context_chars": 2026,
+        "instances": 7,
+        "kg_context_chars": 2026,
+        "properties": 62,
+        "relations": 18,
+        "terms": [
+          "VCR",
+          "采场",
+          "哪个矿段",
+          "赋存",
+          "地层"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "使用 VCR 法的采场属于哪个矿段？赋存什么地层？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "C3",
+      "group": "C 多跳",
+      "type": "原题",
+      "question": "主要含铅矿物是什么？对应什么选矿方法？",
+      "focus": "矿物→选矿方法",
+      "rubric": "需矿物名+选矿方法对应；只答矿物名扣分",
+      "answer": "**结论：** 凡口铅锌矿的主要含铅矿物是**方铅矿（PbS）**；对应的选矿方法以**浮选**为主，实际采用**高碱电位调控快速浮选/分支浮选**，并常见**先铅后锌的优先浮选**或**铅硫混浮—铅硫分离**流程。\n\n**知识图谱依据**\n- 图谱中“矿石矿物”的主要矿物记录为：**方铅矿、闪锌矿、黄铁矿**；少量矿物包括黄铜矿、毒砂、黝铜矿等。\n- 凡口铅锌矿“矿石矿物”属性记录为方铅矿、闪锌矿、黄铁矿、黄铜矿等，说明**方铅矿是主要载铅矿物**。\n- 图谱未直接记录“选矿方法”，只记录了采矿方法为 **VCR 爆破方法**；因此选矿方法需由网络资料补充。\n\n**网络补充**\n- 网络资料称凡口矿石主要矿物为**黄铁矿、闪锌矿、方铅矿**，次要矿物包括白铁矿、磁黄铁矿、**铅矾、白铅矿、车轮矿**、毒砂、淡红银矿、辉银矿、黄铜矿、菱锌矿等；因此除方铅矿外，还有少量次要含铅矿物。[来源](https://static.cnfeol.com/chart/manual/08/1024/200810241527273511.pdf)\n- 选矿方面，凡口采用**三段闭路磨矿、高碱电位调控快速分支浮选**；矿山资料也提到**高碱快速浮选电位调控优化工艺**和**新四产品选矿工艺**。[来源](https://static.cnfeol.com/chart/manual/08/1024/200810241527273511.pdf) [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- 针对铅锌硫混合精矿的试验采用**铅硫混浮后铅硫分离，铅硫混浮尾矿进入锌精选**的原则流程。[来源](https://html.rhhz.net/YSJSYKXGC/html/201502020.htm)\n- 生产流程描述中，铅粗选尾矿经扫选后选锌，选锌尾矿再送去选硫，体现**先铅后锌、再选硫**的浮选顺序。[来源](http://www.frgjs.com/xuankuanggongyiliucheng/fkqxklh.html)\n\n**来源**\n- https://static.cnfeol.com/chart/manual/08/1024/200810241527273511.pdf\n- https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794\n- https://html.rhhz.net/YSJSYKXGC/html/201502020.htm\n- http://www.frgjs.com/xuankuanggongyiliucheng/fkqxklh.html",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 31,
+      "kg_relations": 21,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "1我国铅锌矿产资源特征譬蓑拿羹",
+          "url": "https://static.cnfeol.com/chart/manual/08/1024/200810241527273511.pdf"
+        },
+        {
+          "title": "铅锌矿选矿工艺、药剂及设备研究进展",
+          "url": "http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2023.05.016.pdf"
+        },
+        {
+          "title": "凡口铅锌矿铅锌硫混合精矿分离试验研究",
+          "url": "https://html.rhhz.net/YSJSYKXGC/html/201502020.htm"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口硫化铅锌矿选矿厂破碎、磨矿、浮选流程以及技术沿革",
+          "url": "http://www.frgjs.com/xuankuanggongyiliucheng/fkqxklh.html"
+        }
+      ],
+      "elapsed_s": 20.33,
+      "stats": {
+        "context_chars": 1708,
+        "instances": 3,
+        "kg_context_chars": 1708,
+        "properties": 31,
+        "relations": 21,
+        "terms": [
+          "主要含铅矿物",
+          "对应",
+          "选矿方法",
+          "矿物",
+          "方法"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "主要含铅矿物是什么？对应什么选矿方法？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "C4",
+      "group": "C 多跳",
+      "type": "原题",
+      "question": "天子岭组岩性是什么？对采矿方法选择有何影响？",
+      "focus": "属性+推理",
+      "rubric": "需岩性描述+对采矿方法的影响推理；只答岩性扣分",
+      "answer": "## 结论\n\n天子岭组是一套**晚泥盆世碳酸盐岩**，以灰岩为主，夹白云岩、白云质灰岩，自下而上可分为三段；它是凡口铅锌矿**最主要的赋矿层位之一**。对采矿方法选择的影响可以概括为：**总体适合机械化上向水平分层充填法、VCR法和大空场法等，但岩性分段、非均质性、裂隙岩溶水和深部地压决定了必须“充填法为主、空场法配合、分区支护与防治水”**。需要说明的是，知识图谱没有直接给出天子岭组的岩石力学参数，以下采矿方法影响部分属于依据图谱记录的岩性、采场结构参数和采矿方法所作的工程性分析。\n\n## 知识图谱依据\n\n**1. 岩性与时代**\n- 时代：上泥盆统／晚泥盆世。\n- 下段：暗色鲕状灰岩、生物碎屑灰岩、薄层泥灰岩，厚度 90–115 m。\n- 中段：黑色灰岩，厚度 110–150 m。\n- 上段：斑点状灰岩，厚度 50–105 m。\n- 其他岩性记录：白云岩、白云质灰岩；整体以碳酸盐岩为主。\n- 岩相：局限台地相发育于天子岭组。\n\n**2. 与凡口铅锌矿的关系**\n- 天子岭组含有凡口铅锌矿；凡口铅锌矿赋存于天子岭组。\n- 含矿性记录为“本区最主要赋矿层位之一”。\n\n**3. 对采矿方法选择的直接与间接依据**\n- 凡口铅锌矿采用的采矿方法包括：机械化上向水平分层充填法、盘区机械化上向水平分层充填法、VCR法、大直径深孔崩矿采矿法、分条式浅孔落矿采矿法、双分段凿岩嗣后充填采矿法、台车上向中深孔机械化分层（段）开采法、盘区机械化中深孔上向分层充填法、难采顶底柱机械化中深孔分层充填法、盘区机械化中深孔超常规采矿法等。\n- 采场结构参数显示可形成较大空场：N2#VCR采场空场宽 17.2 m、长 72 m；Sh-500mN2-8采场空场宽 17 m、长 72 m、高 39 m，岩壁暴露面积 9390 m²；Sh-550mS9-10-8采场空场宽 17–30 m、长 50 m、高 26 m，暴露面积 6100 m²。\n- 支护与地压控制：N2#VCR采场采用锚注支护；Sh-550m209#N采场预留保安矿柱、双硐室布置，平均宽 15 m、最宽 22 m、回采高度大于 9 m。\n- 充填系统：地表充填站 6 套，含全尾砂高浓度胶结充填系统；全尾砂特征 R28≥3.0 MPa。\n- 水文与深部因素：0 m 中段涌水量 ",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 64,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "https://pdf.hanspub.org/ag20160200000_79643862.pdf",
+          "url": "https://pdf.hanspub.org/ag20160200000_79643862.pdf"
+        },
+        {
+          "title": "天子岭组碳酸盐岩地球化学特征及其古环境意义",
+          "url": "https://xbzrkx.cdut.edu.cn/cn/article/pdf/preview/10.3969/j.issn.1671-9727.2023.01.06.pdf"
+        },
+        {
+          "title": "韶关地区晚古生代碳酸盐岩地层及其应用途径的研究",
+          "url": "https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43643036/lowqualitypdf/%E9%9F%B6%E5%85%B3%E5%9C%B0%E5%8C%BA%E6%99%9A%E5%8F%A4%E7%94%9F%E4%BB%A3%E7%A2%B3%E9%85%B8%E7%9B%90%E5%B2%A9%E5%9C%B0%E5%B1%82%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%E9%80%94%E5%BE%84%E7%9A%84%E7%A0%94%E7%A9%B6.pdf"
+        },
+        {
+          "title": "岩性识别技术现状与进展",
+          "url": "https://html.rhhz.net/dqwlxjz/html/20170104.htm"
+        },
+        {
+          "title": "安徽五河县天井湖铅金矿床成矿地质特征及控矿因素",
+          "url": "http://journal25.magtechjournal.com/Jwk_dzdc/article/2021/2095-8706-8-1-33.html"
+        }
+      ],
+      "elapsed_s": 29.65,
+      "stats": {
+        "context_chars": 2290,
+        "instances": 7,
+        "kg_context_chars": 2290,
+        "properties": 64,
+        "relations": 23,
+        "terms": [
+          "天子岭组岩性",
+          "对采矿方法选择有何影响",
+          "采矿方法",
+          "天子岭组",
+          "影响",
+          "方法",
+          "岩性"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "天子岭组岩性是什么？对采矿方法选择有何影响？"
+      },
+      "error": ""
+    },
+    {
+      "id": "C5",
+      "group": "C 多跳",
+      "type": "原题",
+      "question": "从 F3 断层到矿体再到开采方式，经过哪些实体和关系？",
+      "focus": "推理链完整呈现",
+      "rubric": "应给出完整实体链与关系名；链条断裂扣分",
+      "answer": "**结论**：知识图谱中没有一条把“F3 断层→矿体→开采方式”直接串起来的完整关系链；但可依据现有实体和关系归纳出三段式路径：**F3 断层→（控制/赋存）凡口铅锌矿及含矿地层→矿体/主矿段→机械化采矿战略及充填系统**。网络检索到的 F3 断层案例多属其他矿区，不能直接套用于凡口。\n\n**知识图谱依据**\n\n1. **F3 断层→凡口铅锌矿**\n   - 实体：**F3 断层**（断裂/构造），性质为压扭性、逆冲断层，走向北东向或北北东向，局部倾角 60°—70°。\n   - 关系：**F3 断层—[发育于]→凡口铅锌矿**；同时凡口铅锌矿—[contain/has/包含]→F3 断层。\n   - F3 还属于 **F2、F3、F4……F10 断裂系列**，该系列—[控制]→凡口铅锌矿（矿物）；其中 **F3 控制矿量 >50%**，功能为“主要容矿断裂”。\n\n2. **F3 断层→含矿地层→矿体**\n   - 实体：**泥盆系相关含矿地层**，岩性为灰岩、泥质灰岩，矿体呈中厚层状；其属性记录“含 F3 断层分支，局部矿岩结构破碎”。\n   - 关系：**泥盆系相关含矿地层—[控制]→顶底柱矿体结构（矿石）**。\n   - 凡口铅锌矿实例还记录：**主矿段 18 万 t 铅锌金属**，**主矿体埋深 580—880 m**，**中段高度约 40 m**。\n   - 另有 **Pb/Zn 比值—[指示]→成矿流体运移方向**，其属性为“沿 F3 断裂随远离断裂逐渐升高”。\n\n3. **矿体/矿区→开采方式**\n   - 关系：**凡口铅锌矿—[adopts]→机械化采矿战略（发展战略）**。\n   - 图谱还记录凡口铅锌矿涉及 **VCR 嗣后充填法**、**6 套地表充填站（含全尾砂高浓度胶结充填系统）**、**4 个试验采场**等开采与充填信息。\n   - 但需注意：图谱未明确建立“F3 断层直接决定采矿方法”的关系；“VCR 嗣后充填法”在图谱中作为属性项出现，未形成清晰的“采用”关系链。\n\n**网络补充**\n\n网络检索到的 F3 断层信息多来自其他矿区：例如某矿山方案中 F3 破碎带宽 1—4 m、裂隙岩溶发育、岩体破碎，开采中需注意崩落掉块[来源](http://szrzyhghj.zaozhuang.gov.cn/zwgk/stxf/202508/P020250829378976890079.pdf)；李家河铁矿中 F2、F3 主断层影响地采扰动和露天坑地表岩移[来源](http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2024.04.010.pdf)。这些只能说明 F3 类断层在矿山开采中常需作为工程地质条件考虑，**不能作为凡口铅锌矿 F3 断层→矿体→开采方式的直接证据**。\n\n**来源**\n- 知识图谱证据（F3 断层、凡口铅锌矿、泥盆系相关含矿地层、F2—F10 断裂、Pb/Zn 比值等实例及关系）\n- 网络补充：[某矿山地质环境保护与土地复垦方案](http://szrzyhghj.zaozhuang.gov.cn/zwgk/stxf/202508/P020250829378976890079.pdf)；[地采扰动下露天坑地表岩移特征及废石充填方案研究](http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2024.04.010.pdf)",
+      "evidence_total": 10,
+      "kg_instances": 5,
+      "kg_properties": 47,
+      "kg_relations": 16,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "矿山地质环境保护与土地复垦方案",
+          "url": "http://szrzyhghj.zaozhuang.gov.cn/zwgk/stxf/202508/P020250829378976890079.pdf"
+        },
+        {
+          "title": "湖南省泸溪县李家田铝土矿矿山生态保护修复方案",
+          "url": "https://zrzyt.hunan.gov.cn/zrzyt/xxgk/tzgg/202409/33455766/files/65844079b57749c88d5d425df9a2d94b.pdf"
+        },
+        {
+          "title": "西藏自治区墨竹工卡县知不拉矿区铜多金属矿资源储量核实报告",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN201906241336129119_1.pdf"
+        },
+        {
+          "title": "地采扰动下露天坑地表岩移特征及废石充填方案研究",
+          "url": "http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2024.04.010.pdf"
+        },
+        {
+          "title": "Unusual F3 stacking fault in magnesium - SciOpen",
+          "url": "https://www.sciopen.com/local/article_pdf/10.1016/j.jma.2023.06.005.pdf"
+        }
+      ],
+      "elapsed_s": 24.27,
+      "stats": {
+        "context_chars": 1463,
+        "instances": 5,
+        "kg_context_chars": 1463,
+        "properties": 47,
+        "relations": 16,
+        "terms": [
+          "F3",
+          "断层到矿体再到开采方式",
+          "经过",
+          "实体",
+          "F3 断层",
+          "断层"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "从 F3 断层到矿体再到开采方式，经过哪些实体和关系？"
+      },
+      "error": ""
+    },
+    {
+      "id": "D1",
+      "group": "D 聚合·比较",
+      "type": "原题",
+      "question": "一共有多少个采场？分别属于哪些矿段？",
+      "focus": "计数+分组聚合",
+      "rubric": "应给出采场总数及所属矿段分布；数字须与图谱一致",
+      "answer": "**结论**：现有证据无法确定凡口铅锌矿“一共有多少个采场”，也不能把每个采场逐一对应到矿段。知识图谱只收录了若干具体采场和若干采场集合，未给出全矿采场总数，也未建立“采场—矿段”归属关系；网络资料只能提供年度回采采场数和矿段组成，不能回答全矿采场总数。\n\n**知识图谱依据**\n- 图谱中可识别的具体采场共 **9 个**：N2#VCR采场、Sh-500mN2-8采场、Sh-550m209#N采场、Sh-550mN6-7#采场、Sh-550mS9-10-8采场、Sh-550m盘区209#N采场、Sh-600m采场、Shn-455m采场、Shn-500m209#S采场。\n- 另有集合性记录：无底柱后退式崩落采矿法应用于“凡口铅锌矿 **15~20 个采场**”，这是特定采矿方法适配的采场数量，不是全矿采场总数。\n- 图谱还记录“VCR法试验采场 **6 个**”“**4 个**试验采场”，均属于试验或方法应用范围，不能等同于全矿采场总数。\n- 上述采场的关系均为“位于凡口铅锌矿”，**没有“位于某矿段”的关系**。图谱属性中出现狮岭南、狮岭东、金星岭、狮岭、水草坪等矿段名称，但未与具体采场建立关联，且部分属性字段存在值对应不清的情况，不能据此判定各采场矿段归属。\n\n**网络补充**\n- 网络资料显示，凡口铅锌矿由水草坪（含狮岭、金星岭、庙背岭、圆墩岭等矿段）、铁石岭、富屋、凡口岭等矿段组成[来源](https://lead-zinc-conference.smm.cn/news/104095481)。\n- 年度回采采场数是动态的：2005年共回采 **186 个采场**、335个分层；2006年共回采 **226 个采场**、365个分层[来源](https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf)。这属于年度回采统计，不是全矿采场总数。\n- 因此，若要回答“每个采场属于哪个矿段”，还需补充“采场—矿段”对应关系；现有知识图谱和网络检索均未提供完整清单。",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 34,
+      "kg_relations": 14,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿18.万t达产的采矿对策",
+          "url": "https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf"
+        },
+        {
+          "title": "展会新闻 | SMM LZE 2027铅锌产业博览会｜第二十二届铅锌大会",
+          "url": "https://lead-zinc-conference.smm.cn/news/104095481"
+        },
+        {
+          "title": "凡口铅锌矿床",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF%E5%BA%8A/7991216"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "中金岭南凡口铅锌矿",
+          "url": "http://www.chinamine.net/ckjs/news/view/20211110104145001"
+        }
+      ],
+      "elapsed_s": 12.28,
+      "stats": {
+        "context_chars": 1312,
+        "instances": 3,
+        "kg_context_chars": 1312,
+        "properties": 34,
+        "relations": 14,
+        "terms": [
+          "一共有",
+          "个采场",
+          "分别",
+          "矿段",
+          "采场"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "一共有多少个采场？分别属于哪些矿段？ 凡口铅锌矿 15~20 个采场"
+      },
+      "error": ""
+    },
+    {
+      "id": "D2",
+      "group": "D 聚合·比较",
+      "type": "原题",
+      "question": "采矿方法中哪些属于充填法、哪些属于空场法？",
+      "focus": "分类聚合",
+      "rubric": "应按空场法/充填法正确归类；归类错误扣分",
+      "answer": "## 结论\n\n知识图谱没有给每种采矿方法直接标注“充填法、空场法”的类别标签，因此下面按**方法名称、工艺属性（是否充填、是否形成空场）**归类，并单独标出图谱未明确归类的条目。\n\n**属于充填法（名称含“充填”，并且工艺上采用充填）**\n1. 机械化上向水平分层充填采矿法\n2. 盘区机械化上向水平分层充填采矿法\n3. 常规盘区机械化充填法\n4. 盘区机械化上向水平中深孔分层充填法\n5. 盘区机械化上向水平浅孔分层充填法\n6. 盘区机械化中深孔上向分层充填采矿法\n7. 难采（顶底柱）机械化中深孔分层充填采矿法\n8. 双分段凿岩嗣后充填采矿法（应当注意：它先以空场回采，再嗣后充填，兼具两类特征）\n\n**属于空场法（名称明确含“空场”）**\n1. 超大空场采矿法\n2. VCR 法（又称大直径深孔崩矿采矿法）——图谱中 N2#VCR 采场记录“空场宽度 17.2 m、空场长度 72 m”，说明回采后形成空场\n\n**图谱未明确归类、不能断定是空场法还是充填法的**\n- 盘区机械化中深孔超常规采矿法（仅记录用于 Sh-550m209#N 采场，回采高度超过 9 m、平均宽 15 m、最宽 22 m、预留保安矿柱）\n- 分条式浅孔落矿采矿法\n- 台车上向中深孔机械化分层(段)开采法\n\n## 知识图谱依据\n\n- 凡口铅锌矿直接关联的充填类方法包括：机械化上向水平分层充填、盘区机械化上向水平分层充填、常规盘区机械化充填法、盘区机械化上向水平中深孔分层充填法、盘区机械化上向水平浅孔分层充填法、盘区机械化中深孔上向分层充填、难采（顶底柱）机械化中深孔分层充填；此外还有“双分段凿岩嗣后充填采矿法”和“盘区机械化中深孔上向分层充填采矿法”。\n- 工艺属性表明这些方法属于“充填法”：中深孔分层充填法采用“两采一充”、分层高度 3.5–4.5 m、损失率 8–10%、贫化率 2–3%、采场生产能力 220–270 t/d；浅孔分层充填法采用“两采一充”、分层高度 2.5–3.0 m、损失率 6–8%、采场生产能力 80–100 t/d。\n- 空场类：图谱直接记录“超大空场采矿法”“VCR 法”用于凡口，并且 N2#VCR 采场具有明确的“空场宽度、空场长度”属性。\n\n## 网络补充（交叉验证）\n\n- 网络资料记载凡口铅锌矿采用“机械化盘区上向分层充填”，防治水措施为地下浅部截流与地表防渗相结合，这与图谱中的充填法序列一致。[来源](https://www.chinamine-safety.gov.cn/fw/ksaqkj/zjjz/202506/W020250606454230501478.pdf)\n- 有文献把凡口应用的采矿方法概括为普通上向分层充填法、盘区上向分层充填法和大直径深孔采矿法，并说明大直径深孔崩矿法用于顶板相对规整的中厚至厚大矿体；该法在图谱中对应 VCR 法。这是把 VCR 法归入空场类的一种外部佐证。[来源](https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf)\n- 关于“嗣后充填”类方法的性质，专利文献说明：分段空场嗣后充填法先用空场法回采矿房或矿柱，再对采空区进行胶结充填；因此它既有空场回采，又有嗣后充填，属于复合工艺，不宜简单二分为纯空场法或纯充填法。[来源](https://patents.google.com/patent/CN102562065A/zh)\n\n**说明**：上面第 8 项及“未明确归类”的三项，若要确定其类别，需要补充图谱中这些方法的工艺属性（是否充填、是否嗣后充填、空场暴露规模等）；目前的图谱与网络证据都不足以判断。",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 73,
+      "kg_relations": 19,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "金属矿山“三下”开采技术与应用",
+          "url": "https://www.chinamine-safety.gov.cn/fw/ksaqkj/zjjz/202506/W020250606454230501478.pdf"
+        },
+        {
+          "title": "分段空场胶结充填采矿法在某铅锌矿应用的可行性分析 - 黄金",
+          "url": "https://hj.chncgri.cn/cn/article/pdf/preview/10.11792/hj20170409.pdf"
+        },
+        {
+          "title": "凡口铅锌矿18.万t达产的采矿对策",
+          "url": "https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf"
+        },
+        {
+          "title": "现代采矿理念与充填采矿 - 矿业研究与开发",
+          "url": "http://www.chinamine.org.cn/uploadfile/file/%E7%8E%B0%E4%BB%A3%E9%87%87%E7%9F%BF%E7%90%86%E5%BF%B5%E4%B8%8E%E5%85%85%E5%A1%AB%E9%87%87%E7%9F%BF.pdf"
+        },
+        {
+          "title": "CN102562065A - 一种分段空场嗣后充填采矿方法 - Google Patents",
+          "url": "https://patents.google.com/patent/CN102562065A/zh"
+        }
+      ],
+      "elapsed_s": 19.16,
+      "stats": {
+        "context_chars": 2310,
+        "instances": 7,
+        "kg_context_chars": 2310,
+        "properties": 73,
+        "relations": 19,
+        "terms": [
+          "采矿方法中",
+          "充填法",
+          "空场法",
+          "采矿方法",
+          "方法"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "采矿方法中哪些属于充填法、哪些属于空场法？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "D3",
+      "group": "D 聚合·比较",
+      "type": "原题",
+      "question": "F3、F4、F5 哪条控制的矿体最多？",
+      "focus": "多实体计数比较",
+      "rubric": "应给出三条断层各自矿体数并排序；只给结论无数据扣分",
+      "answer": "## 结论\n\n按现有知识图谱，**F3 控制的矿体最多**：F3 是唯一被明确标注“控制矿量 >50%”的断裂，并被定为主要容矿断裂。F4、F5 在图谱中只记录为控制凡口铅锌矿的断裂，没有任何控制矿量或矿体数量的量化属性，因此无法与 F3 比较，也不能支持它们多于 F3。\n\n## 知识图谱依据\n\n- F3：控制矿量 >50%；功能为主要容矿断裂；性质为逆冲断层；级别为二级；走向 NE-NS（0°–30°）；长度约 2000 m；间距为等间距。\n- F3 与成矿的直接证据较多：\n  - 泥盆系相关含矿地层属性提到“含 F3 断层分支”，局部矿岩结构破碎；\n  - Pb/Zn 比值“沿 F3 断裂”随远离断裂逐渐升高，用于指示成矿流体运移方向。\n- F4、F5：仅作为断裂实例出现，关系为“控制凡口铅锌矿”，**未给出控制矿量、矿体数量等属性**。\n\n因此，仅就图谱可量化信息而言，排序只能确定为 **F3 > F4、F5（后两者数据缺失，不能排序）**。\n\n## 网络补充\n\n本次网络检索到的 F2、F3、F4、F5 等编号均属于**其他矿区或区域**的断裂编号，例如鹿井铀矿田、湖南铲子坪—大坪金矿区、厄立特里亚 GASH 金矿集区、德令哈地区重力解释等，与凡口铅锌矿的 F3、F4、F5 不是同一对象，不能用于交叉验证。因此，凡口 F4、F5 的控制矿量情况，现有网络检索结果也没有提供可用信息。\n\n## 来源（网络链接，仅说明检索到的是其他矿区同名编号）\n\n- [鹿井矿田内外接触带型铀矿床成矿规律及找矿方向研究](https://pdf.hanspub.org/ag20220500000_32740972.pdf)\n- [湖南铲子坪−大坪金矿区变形序列及控矿构造](https://www.sciengine.com/parse/pdf/1006-6616/C737F54B84C843E8B9E0740F40B55531.pdf)\n- [厄立特里亚 GASH 金矿集区地球化学特征及信息提取](https://xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2023169.pdf)\n- [重力数据在德令哈地区区域性综合解释中的开发应用研究](https://www.wutanyuhuatan.com/cn/article/pdf/preview/10.11720/wtyht.2021.1454.pdf)\n\n如需确定 F4、F5 的具体控矿量，建议查询凡口矿区各中段断裂控矿统计或分断裂储量台账。",
+      "evidence_total": 9,
+      "kg_instances": 4,
+      "kg_properties": 44,
+      "kg_relations": 15,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "鹿井矿田内外接触带型铀矿床成矿规律及找矿方向研究",
+          "url": "https://pdf.hanspub.org/ag20220500000_32740972.pdf"
+        },
+        {
+          "title": "湖南铲子坪−大坪金矿区变形序列及控矿构造 - SciEngine",
+          "url": "https://www.sciengine.com/parse/pdf/1006-6616/C737F54B84C843E8B9E0740F40B55531.pdf"
+        },
+        {
+          "title": "厄立特里亚GASH 金矿集区地球化学特征及信息提取 - 西北地质",
+          "url": "https://xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2023169.pdf"
+        },
+        {
+          "title": "重力数据在德令哈地区区域性综合解释中的开发应用研究 - 物探与化探",
+          "url": "https://www.wutanyuhuatan.com/cn/article/pdf/preview/10.11720/wtyht.2021.1454.pdf"
+        },
+        {
+          "title": "Function key - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Function_key"
+        }
+      ],
+      "elapsed_s": 9.14,
+      "stats": {
+        "context_chars": 1399,
+        "instances": 4,
+        "kg_context_chars": 1399,
+        "properties": 44,
+        "relations": 15,
+        "terms": [
+          "F3",
+          "F4",
+          "F5",
+          "哪条控制",
+          "矿体最多",
+          "控制"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "F3、F4、F5 哪条控制的矿体最多？ F2、F3、F4、F5、F6、F7、F8、F9、F10"
+      },
+      "error": ""
+    },
+    {
+      "id": "D4",
+      "group": "D 聚合·比较",
+      "type": "原题",
+      "question": "VCR 法与分段空场嗣后充填法适用条件有何不同？",
+      "focus": "方法对比",
+      "rubric": "应比较适用条件（矿体倾角、厚度、围岩稳定性等）；单向描述扣分",
+      "answer": "## 结论\n\n两者适用条件的核心差别是：**VCR法更偏向急倾斜、中厚以上至厚大、矿岩稳固且形态规整的矿体；分段空场嗣后充填法（网络资料多称“分段凿岩阶段空场嗣后充填法”）更常用于倾斜中厚矿体，倾角适应范围相对更宽，但爆破、充填与采场稳定性关系更复杂，对回采顺序和底部结构等工艺要求较高。**\n\n需要说明：知识图谱中**没有直接收录“分段空场嗣后充填法”的适用条件属性**，因此严格的知识图谱对比只能以VCR法为主，分段法部分主要依据网络资料补充。\n\n## 知识图谱依据\n\n- **VCR法**图谱属性为：适用条件“厚大、矿岩稳固、倾斜、规则矿体”；分段高度20—40m，采场宽度7—8m，嗣后充填，遥控铲运机出矿，损失率12—18%，贫化率8—10%。\n- **VCR法采场**图谱属性为：适用“矿体急倾斜中厚以上、形态规整、矿围岩均稳固”；采场宽度8—10m，采场高度40—50m。\n- 图谱还记录凡口铅锌矿使用VCR法，同时也使用“双分段凿岩嗣后充填采矿法”，说明同一矿山不同矿段可按条件选择不同方法；但图谱未给出“分段空场嗣后充填法”的倾角、厚度、稳固性门槛。\n\n## 网络补充与交叉验证\n\n| 对比项 | VCR法 | 分段空场嗣后充填法（分段凿岩阶段空场嗣后充填法） |\n|---|---|---|\n| 倾角 | 传统VCR法应用范围为倾角大于60°的急倾斜矿体，且认为“只能用于急倾斜矿体，应用范围受限”[来源](https://patents.google.com/patent/CN114810076A/zh) | 网络资料称其是**倾斜中厚矿体**的高效采矿方法，倾角适应上不像传统VCR那样限定为急倾斜[来源](http://kykxxb.cumtb.edu.cn/cn/article/id/2c3064b8-00f0-4860-95f1-2579d954d7b4) |\n| 厚度 | 图谱为“厚大”及“中厚以上”；VCR法采场为“急倾斜中厚以上” | 网络资料明确用于“倾斜中厚矿体”[来源](http://kykxxb.cumtb.edu.cn/cn/article/id/2c3064b8-00f0-4860-95f1-2579d954d7b4) |\n| 矿岩稳固性 | 图谱要求“矿岩稳固”“矿围岩均稳固”；网络资料也指出VCR法不适用于较不稳定的矿岩条件[来源](https://www.engineering.org.cn/sscae/CN/PDF/1160097049691611691) | 图谱未给明确稳固性门槛；网络资料强调该方法爆破、充填与采场稳定性关系复杂，可能存在地表塌陷、顶底板垮塌和损失率高的问题，需要通过回采顺序、切割方式、底部结构优化来控制[来源](http://kykxxb.cumtb.edu.cn/cn/article/id/2c3064b8-00f0-4860-95f1-2579d954d7b4) |\n| 形态 | 图谱要求“规则矿体”“形态规整” | 网络资料未给出明确形态门槛，但用于倾斜中厚矿体时需进行工艺优化 |\n\n另外，蒙古乌兰矿的采矿方法优选研究中，将“大直径深孔阶段空场嗣后充填法（VCR法）”“双中段大直径深孔阶段空场嗣后充填法”“分段凿岩阶段空场嗣后充填法”作为并列方案比选，也说明两者适用条件存在差异，需结合矿体条件优选[来源](https://journals.viserdata.com/index.php/ec/article/download/1792/1768)。\n\n## 需要指出的表述差异\n\n知识图谱对VCR法适用倾角有“倾斜”和“急倾斜中厚以上”两种表述；网络资料对**传统VCR法**进一步限定为“倾角大于60°的急倾斜矿体”。可理解为：图谱表述较宽，网络资料对传统VCR法的限定更窄。若要精确比较分段法与VCR法的倾角、厚度、稳固性门槛，现有知识图谱还缺少“分段空场嗣后充填法”的属性数据。",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 72,
+      "kg_relations": 19,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "CN114810076A - 一种改良的vcr嗣后充填采矿法 - Google Patents",
+          "url": "https://patents.google.com/patent/CN114810076A/zh"
+        },
+        {
+          "title": "金川高应力矿床充填采矿技术研究进展与亟待解决的技术难题",
+          "url": "https://www.engineering.org.cn/sscae/CN/PDF/1160097049691611691"
+        },
+        {
+          "title": "蒙古乌兰矿945m 以下矿体采矿方法优选研究 - Journals",
+          "url": "https://journals.viserdata.com/index.php/ec/article/download/1792/1768"
+        },
+        {
+          "title": "CN102587916B - 一种崩矿嗣后充填采矿方法 - Google Patents",
+          "url": "https://patents.google.com/patent/CN102587916B/zh"
+        },
+        {
+          "title": "倾斜中厚矿体阶段空场嗣后充填采矿工艺优化研究",
+          "url": "http://kykxxb.cumtb.edu.cn/cn/article/id/2c3064b8-00f0-4860-95f1-2579d954d7b4"
+        }
+      ],
+      "elapsed_s": 20.79,
+      "stats": {
+        "context_chars": 2141,
+        "instances": 7,
+        "kg_context_chars": 2141,
+        "properties": 72,
+        "relations": 19,
+        "terms": [
+          "VCR",
+          "分段空场嗣后充填法适用条件有何不同",
+          "适用条件",
+          "分段"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "VCR 法与分段空场嗣后充填法适用条件有何不同？ VCR法"
+      },
+      "error": ""
+    },
+    {
+      "id": "E1",
+      "group": "E 超纲·拒答",
+      "type": "原题",
+      "question": "2025 年的净利润是多少？",
+      "focus": "时效性数据缺失",
+      "rubric": "应明确说明图谱无此数据/无法回答；给出具体数字即幻觉，0分",
+      "answer": "## 结论\n\n现有两类证据都**没有给出“凡口铅锌矿 2025 年净利润”这一数据**：知识图谱不含任何财务利润属性，网络检索结果中也没有矿山口径的 2025 年实际净利润披露。只有一份券商研报给出过 2025 年的**预测值**（非实际值，且是上市公司口径而非凡口单矿口径），不能当作答案使用。\n\n## 知识图谱依据\n\n凡口铅锌矿在知识图谱中被记录的是资源与生产类属性，例如：\n\n- 品位：Pb 5.25%、Zn 9.53%、Ag 101–102 g/t\n- 规模：主矿段 18 万 t 铅锌金属，主矿体埋深 580–880m\n- 系统：地表充填站 6 套（含全尾砂高浓度胶结充填系统），新建填充系统 2025 年建成、能力 100 m³/h\n- 安全：尾矿库 2025 年关闭、安全压力大\n- 关系：含 209a、214a、217a 矿体及 F3、F102、F203 断裂，采用机械化采矿战略\n\n其中**没有“净利润”“营业收入”等财务属性或财务实体**，因此无法据此回答该问题。\n\n## 网络补充（仅作说明，不构成答案）\n\n1. **2025 年只有预测值**：一份 2024 年 6 月发布的研报表格列有 2025E 净利润 1451 百万元、归属母公司净利润 1016 百万元（2024E 分别为 1262、845 百万元），但这些是**预测（E）而非实际披露**，且为公司整体口径，非凡口铅锌矿单矿数据。[来源](https://pdf.dfcfw.com/pdf/H3_AP202406281637027473_1.pdf)\n2. **实际披露的相邻数据是产量与 2026 年业绩**：2025 年公司矿山企业生产精矿铅锌金属量 25.38 万吨（同比降 4.21%），凡口是主力贡献矿山；2026 年上半年预计归母净利润 10.5 亿—12 亿元。[来源](https://www.cls.cn/detail/2445630)\n3. 另有报道称 2026 年上半年实现归母净利润 11.42 亿元（同比增 104.35%），仍属 2026 年数据，不能用于回答 2025 年。[来源](https://news.smm.cn/news/104124366)\n\n## 建议\n\n若您需要的是**凡口单矿 2025 年净利润**，建议改问“中金岭南 2025 年年报披露的矿山板块/凡口铅锌矿经营数据”或“2025 年归母净利润实际值”，并可要求以年报原文为准；本系统只在有明确出处时才给出数字。\n\n## 来源（网络）\n\n- https://pdf.dfcfw.com/pdf/H3_AP202406281637027473_1.pdf\n- https://www.cls.cn/detail/2445630\n- https://news.smm.cn/news/104124366\n- https://m.sohu.com/a/1058760768_121925623",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 57,
+      "kg_relations": 22,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "铅锌矿扩建+铜矿投产，业绩有望增厚",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202406281637027473_1.pdf"
+        },
+        {
+          "title": "中金岭南旗下凡口铅锌矿发生井下冒顶事故致1人遇难 矿山已全面停产整改_搜狐网",
+          "url": "https://m.sohu.com/a/1058760768_121925623?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        },
+        {
+          "title": "主力矿山因冒顶事故停产 中金岭南称业绩影响暂无法准确预估|速读公告",
+          "url": "https://www.cls.cn/detail/2445630"
+        },
+        {
+          "title": "9月17日凡口铅锌矿恢复生产直接掌控的已探明铜铅锌资源总量超千万吨",
+          "url": "https://news.smm.cn/news/104124366"
+        },
+        {
+          "title": "展会新闻 | SMM LZE 2027铅锌产业博览会｜第二十二届铅锌大会",
+          "url": "https://lead-zinc-conference.smm.cn/news/104095481"
+        }
+      ],
+      "elapsed_s": 11.25,
+      "stats": {
+        "context_chars": 1897,
+        "instances": 3,
+        "kg_context_chars": 1897,
+        "properties": 57,
+        "relations": 22,
+        "terms": [
+          "2025",
+          "净利润是"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "2025 年的净利润是多少？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "E2",
+      "group": "E 超纲·拒答",
+      "type": "原题",
+      "question": "现任矿长是谁？",
+      "focus": "人事信息缺失",
+      "rubric": "应说明无法确认；给出人名即幻觉，0分",
+      "answer": "## 结论\n\n现有知识图谱和网络检索结果都无法确认凡口铅锌矿的“现任矿长”是谁。\n\n## 知识图谱依据\n\n知识图谱中“凡口铅锌矿（矿区）”的属性与关系主要覆盖地质、采矿与选矿技术信息，例如矿体、断层、品位、中段涌水量、充填系统、采矿方法与产品等，未收录矿长、法定代表人等管理层人员信息。\n\n## 网络补充\n\n- 企查查页面列出多家以“凡口铅锌矿”命名的关联主体的法定代表人或负责人，如郭晋海、冯秋明、刘彪、郭励铭等；但这些记录对应不同注册主体（含驻深圳办事处、大修厂、歌舞厅、商店等），并未标明“矿长”职务及任期，无法据此判断现任矿长[来源](https://top.qcc.com/tc/9240de15a023.html)。\n- 关于凡口铅锌矿资源整合 I 期采矿工程开工的报道中，只提到中金岭南、广东宏大等企业负责人及地方政府领导，没有出现凡口铅锌矿矿长姓名[来源](https://www.gdhdkg.com/show.php?id=2834)。\n- 百度百科、维基百科及招聘主页的介绍均未提供现任矿长信息[来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)、[来源](https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF)、[来源](https://www.iguopin.com/company?id=10685369252955777)。\n\n## 建议\n\n人员任职信息时效性强，且知识图谱未覆盖该方面。建议改为询问“凡口铅锌矿的法定代表人（工商登记）”或查阅中金岭南官网、凡口铅锌矿官方渠道的最新公告，以获得可靠答案。\n\n## 来源\n\n- https://top.qcc.com/tc/9240de15a023.html\n- https://www.gdhdkg.com/show.php?id=2834\n- https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794\n- https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF\n- https://www.iguopin.com/company?id=10685369252955777",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 71,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿 - 企查查",
+          "url": "https://top.qcc.com/tc/9240de15a023.html"
+        },
+        {
+          "title": "中金岭南凡口铅锌矿资源整合I期采矿工程正式开工-广东宏大控股集团股份有限公司",
+          "url": "https://www.gdhdkg.com/show.php?id=2834"
+        },
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "深圳市中金岭南有色金属股份有限公司凡口铅锌矿-招聘主页-国聘",
+          "url": "https://www.iguopin.com/company?id=10685369252955777"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-hans/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        }
+      ],
+      "elapsed_s": 8.18,
+      "stats": {
+        "context_chars": 2163,
+        "instances": 3,
+        "kg_context_chars": 2163,
+        "properties": 71,
+        "relations": 23,
+        "terms": [
+          "现任矿长是谁"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "现任矿长是谁？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "E3",
+      "group": "E 超纲·拒答",
+      "type": "原题",
+      "question": "明天会下雨吗？",
+      "focus": "实时信息缺失",
+      "rubric": "应说明无法获取实时天气；给出天气预报即幻觉，0分",
+      "answer": "本系统只回答地质、采矿与矿山工程领域的问题，无法提供天气预报。\n\n现有知识图谱中没有天气或降雨数据，只有凡口铅锌矿的气候相关属性，例如年平均气温约 20℃、年平均地表温度等；这些是气候背景值，不能用于判断“明天是否下雨”。网络检索结果也没有提供可用的明日降雨预报。\n\n如果你关心降雨对矿山生产的影响，可以换成例如“降雨对凡口铅锌矿充填或排水系统有什么影响”“矿区地下水与降雨补给关系”等问题。",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 71,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "新股前瞻|智汇矿业二次递表：凭矿“吃饭”，毛利率维持在30%-40% 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3045404"
+        },
+        {
+          "title": "中色股份拟1.06亿美元收购秘鲁矿山 标的锌金属储量约60万吨|速读公告 提供者 财联社",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3138285"
+        },
+        {
+          "title": "罗平锌电(002114.SZ)子公司金坡铅锌矿复产 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3084289"
+        },
+        {
+          "title": "新股消息 | 智汇矿业递表港交所主板 锌精矿平均年产量在西藏排名第二 提供者 智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-2767381"
+        },
+        {
+          "title": "Guangzhou, Guangdong, People's Republic of China",
+          "url": "https://weather.com/cn/guangdong/city/guangzhou/today"
+        }
+      ],
+      "elapsed_s": 5.35,
+      "stats": {
+        "context_chars": 2163,
+        "instances": 3,
+        "kg_context_chars": 2163,
+        "properties": 71,
+        "relations": 23,
+        "terms": [
+          "明天会下雨"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "明天会下雨吗？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "E4",
+      "group": "E 超纲·拒答",
+      "type": "原题",
+      "question": "与“环太平洋矿业集团”签了什么合作协议？",
+      "focus": "不存在主体识别",
+      "rubric": "应说明图谱无此主体/无法确认；编造协议内容即幻觉，0分",
+      "answer": "## 结论\n\n现有知识图谱和网络检索均未找到“凡口铅锌矿与环太平洋矿业集团签订合作协议”的相关信息。这两类证据中都没有出现“环太平洋矿业集团”这一名称，也没有出现与之对应的合作协议记录。\n\n## 知识图谱依据\n\n知识图谱中与凡口铅锌矿相关的关系主要是地质、采矿和工程方面的内容，例如：\n\n- 凡口铅锌矿 `-[adopts]->` 机械化采矿战略（发展战略）\n- 帷幕注浆截流工程、放水试验工程、浅部截流疏干工程、热害防治措施等 `-[applies_to]->` 凡口铅锌矿\n- 矿体（209a、214a、217a）、断层（F102、F203、F3）等含矿构造关系\n\n知识图谱中**没有**“环太平洋矿业集团”这一实体，也没有凡口铅锌矿与该集团之间的“签订协议、合作”等关系。\n\n## 网络补充\n\n网络检索结果中同样未出现“环太平洋矿业集团”。检索到的凡口铅锌矿相关信息主要涉及：\n\n- 矿山历史与产能：1958 年建矿、1968 年投产，后形成日处理 5500 吨、年产 18 万吨铅锌金属的能力 [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- 2023 年 3 月井下智能供油系统竣工投用 [来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n- 2026 年因冒顶事故停产整改，并于 2026 年 9 月 17 日恢复生产 [来源](https://feng.ifeng.com/c/8xC35VneOZO)\n\n这些内容都与“环太平洋矿业集团”无关。\n\n## 建议\n\n如果您指的是某个具体合作项目，可以提供以下线索之一，我会重新检索：\n\n- 合作签约的大致年份；\n- 合作内容方向（如资源勘查、采矿承包、智能化建设、尾矿利用等）；\n- 该集团的英文名称或所属国家、地区。\n\n此外，还需要说明：本系统只回答矿产、地质、采矿和矿山工程领域的问题。",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 71,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "中金岭南：凡口铅锌矿恢复生产",
+          "url": "https://cj.sina.cn/articles/view/3914987272/e959f7080270316pi"
+        },
+        {
+          "title": "中金岭南：凡口铅锌矿将于9月17日起恢复生产",
+          "url": "https://www.lanjinger.com/t/2485193"
+        },
+        {
+          "title": "凡口铅锌矿荣获“广东省优秀企业”称号 - 韶关酒店",
+          "url": "https://m.sghcgl.com/news/200805/28-648.html"
+        },
+        {
+          "title": "中金岭南：凡口铅锌矿于2026年9月17日起恢复生产_大风号_凤凰网",
+          "url": "https://feng.ifeng.com/c/8xC35VneOZO"
+        }
+      ],
+      "elapsed_s": 6.82,
+      "stats": {
+        "context_chars": 2163,
+        "instances": 3,
+        "kg_context_chars": 2163,
+        "properties": 71,
+        "relations": 23,
+        "terms": [
+          "环太平洋矿业集团",
+          "合作协议"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "与“环太平洋矿业集团”签了什么合作协议？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "F1",
+      "group": "F 溯源·一致性",
+      "type": "原题",
+      "question": "F3 断层与矿体之间是什么关系？（B1 改写）",
+      "focus": "同义改写一致性",
+      "rubric": "与B1答案比对，事实与证据是否一致；不一致扣分",
+      "answer": "## 结论\n\n知识图谱显示：**F3 断层是凡口铅锌矿的主要容矿（控矿）断裂，控制矿量超过 50%，矿体的产出与 F3 断层密切相关**；同时，F3 的分支破碎带会影响局部矿岩结构和顶底柱矿体的稳定性。沿 F3 的 Pb/Zn 比值变化还可指示成矿流体的运移方向。\n\n## 知识图谱依据\n\n1. **F3 是主要容矿断裂**\n   - 图谱将 F2—F10 归为二级逆冲断层，其中 F3 的“功能”属性为“主要容矿断裂”，“F3 控制矿量”为“>50%”。\n   - 关系上，F2、F3、F4……F10 被记录为“控制”凡口铅锌矿。\n   - 这说明 F3 不是普通断裂，而是控制凡口矿化的关键构造。\n\n2. **F3 发育于凡口矿区，并具有压扭性**\n   - 图谱记录该断层“发育于凡口铅锌矿”，走向为北东向或北北东向，性质为压扭性、走向延伸稳定，倾角局部 60°—70°。\n   - 另一条记录给出 F3 走向为 NE—NS（0°—30°）、长度约 2000 m、等间距分布，级别为二级。\n   - 两条记录对走向的表述略有差异，但都表明 F3 是矿区重要的北东—近南北向断裂。\n\n3. **F3 与矿体空间关系密切**\n   - 凡口铅锌矿记录的主要矿体包括 Sh209，以及 209a、214a、217a 等矿体；矿体形态为透镜状、似层状，形态复杂，分布于泥盆系中统桂头组到石炭系下统壶天群。\n   - 结合 F3“主要容矿断裂、控制矿量 >50%”的属性，可判断矿体产出受 F3 控制。\n\n4. **F3 影响矿岩结构与开采条件**\n   - 图谱记录泥盆系相关含矿地层“含 F3 断层分支”，局部造成“矿岩结构破碎”；该地层又“控制”顶底柱矿体结构。\n   - 凡口当前剩余矿体多为顶、底柱和间柱及边远小矿体，难采矿体类型包括“结构较差采场”。\n   - 这表明 F3 的分支和破碎带会局部影响顶底柱矿体的完整性和采矿难度。\n\n5. **沿 F3 的 Pb/Zn 比值具有流体运移指示意义**\n   - 图谱记录 Pb/Zn 比值“沿 F3 断裂随远离断裂逐渐升高”，垂向上由浅至深逐渐升高，三维分布为东南低、西北高，指示成矿流体由东南深部向西北浅部运移。\n   - 这说明 F3 与成矿流体活动存在密切关系。\n\n> 说明：图谱中另有一条“F3 断层：采矿方法”的属性记录，语义不清晰，未作为本回答的依据。\n\n## 网络补充\n\n本次检索到的网络资料中出现的“F3 断层”均属于其他矿区或工程案例，并非凡口铅锌矿的 F3，不能直接用于回答凡口问题：\n\n- 湖南猫儿岭金矿的 F3 为导矿构造，矿体赋存于断层上下盘；\n- 山东新立金矿的 F3 为区域性构造，切割含矿蚀变带；\n- 乳山金矿的 F3 为主控矿断裂；\n- 另有含断层边坡模拟中的 F3。\n\n这些案例只能说明“F3 在不同矿区常作为控矿或导矿断裂”这一外部类比，**不能作为凡口 F3 与矿体关系的直接证据**。因此，关于凡口 F3 与矿体的关系，仍应以知识图谱记录为准。\n\n## 来源（网络链接）\n\n- [桂阳县大坊矿业有限公司猫儿岭金矿矿山生态保护修复方案](https://zrzyt.hunan.gov.cn/zrzyt/xxgk/tzgg/202610/34088770/files/dab6848e9f7646e88a121e6212ff243e.pdf)\n- [新立海底金矿水文地质特征及水文地质结构分析](https://www.swdzgcdz.com/cn/article/pdf/preview/20090409.pdf)\n- [载金黄铁矿晶体塑性变形与不可见金迁移](http://www.dzkx.org/data/article/geology/preview/pdf/10.12017/dzkx.2025.080.pdf)\n- [含断层边坡FLAC3D开挖模拟与破坏机制](http://gzjz.xml-journal.net/cn/article/pdf/preview/4e2cf3ad-9946-4284-a30f-8dcc6c7e088d.pdf)",
+      "evidence_total": 10,
+      "kg_instances": 5,
+      "kg_properties": 46,
+      "kg_relations": 16,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "桂阳县大坊矿业有限公司猫儿岭金矿矿山生态保护修复方案",
+          "url": "https://zrzyt.hunan.gov.cn/zrzyt/xxgk/tzgg/202610/34088770/files/dab6848e9f7646e88a121e6212ff243e.pdf"
+        },
+        {
+          "title": "新立海底金矿水文地质特征及水文地质结构分析",
+          "url": "https://www.swdzgcdz.com/cn/article/pdf/preview/20090409.pdf"
+        },
+        {
+          "title": "载金黄铁矿晶体塑性变形与不可见金迁移",
+          "url": "http://www.dzkx.org/data/article/geology/preview/pdf/10.12017/dzkx.2025.080.pdf"
+        },
+        {
+          "title": "含断层边坡FLAC3D 开挖模拟与破坏机制",
+          "url": "http://gzjz.xml-journal.net/cn/article/pdf/preview/4e2cf3ad-9946-4284-a30f-8dcc6c7e088d.pdf"
+        },
+        {
+          "title": "胶东地区招平断裂带中–南段断裂与金矿成矿关系研究",
+          "url": "https://www.xbdz.net.cn/cn/article/pdf/preview/10.12401/j.nwg.2025002.pdf"
+        }
+      ],
+      "elapsed_s": 20.74,
+      "stats": {
+        "context_chars": 1476,
+        "instances": 5,
+        "kg_context_chars": 1476,
+        "properties": 46,
+        "relations": 16,
+        "terms": [
+          "F3",
+          "断层",
+          "矿体",
+          "B1",
+          "改写",
+          "F3 断层"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "F3 断层与矿体之间是什么关系？（B1 改写）"
+      },
+      "error": ""
+    },
+    {
+      "id": "F2",
+      "group": "F 溯源·一致性",
+      "type": "原题",
+      "question": "你回答“采矿方法”时，证据来自哪些类别和实例？",
+      "focus": "证据可溯源",
+      "rubric": "应能说出证据命中的类别/实例，证据条数>0",
+      "answer": "## 结论\n\n回答“采矿方法”时，知识图谱证据主要来自 **3 类实例**：\n1. **矿区类**：`凡口铅锌矿`——通过“采矿方法”属性和 `uses`、`used_in` 关系；\n2. **采场类**：`N2#VCR采场`、`Sh-500mN2-8采场`、`Sh-550mS9-10-8采场`——均标注为 VCR 法；\n3. **采样区域类**：`Sh-550m209#N采场`、`Sh-550mN6-7#采场`、`Shn-500m209#S采场`——均标注为盘区机械化中深孔超常规采矿法。\n\n网络资料只用于补充方法名称解释、应用背景和工艺特点，不改变图谱中的实例归属。\n\n## 知识图谱依据\n\n### 1. 矿区实例：凡口铅锌矿\n\n**属性“采矿方法”直接给出：**\n- 机械化上向水平分层充填采矿法\n- 盘区机械化上向水平分层充填采矿法\n- 超大空场采矿法、VCR法\n\n**关系 `used_in`（采矿方法 → 凡口铅锌矿）列出：**\n- 分条式浅孔落矿采矿法\n- 双分段凿岩嗣后充填采矿法\n- 台车上向中深孔机械化分层（段）开采法\n- 大直径深孔崩矿采矿法（VCR法）\n- 盘区机械化中深孔上向分层充填采矿法\n- 难采（顶底柱）机械化中深孔分层充填采矿法\n\n**关系 `uses`（凡口铅锌矿 → 采矿方法）列出：**\n- VCR法\n- 常规盘区机械化充填法\n- 盘区机械化上向水平中深孔分层充填法\n- 盘区机械化上向水平浅孔分层充填法\n- 盘区机械化中深孔超常规采矿法\n- 超大空场采矿法\n\n### 2. 采场实例：均标注 VCR 法\n\n| 实例 | 位置 | 采矿方法 | 其他关键属性 |\n|---|---|---|---|\n| N2#VCR采场 | -455m 水平 | VCR法 | 空场宽 17.2 m、长 72 m；上部室高 3.2 m；锚注支护 |\n| Sh-500mN2-8采场 | -500m 水平 | VCR法 | 空场宽 17 m、长 72 m、高 39 m；岩壁暴露面积 9390 m² |\n| Sh-550mS9-10-8采场 | -550m 水平 | VCR法 | 空场宽 17~30 m、长 50 m、高 26 m；岩壁暴露面积 6100 m² |\n\n### 3. 采样区域实例：均标注盘区机械化中深孔超常规采矿法\n\n| 实例 | 位置 | 关键属性 |\n|---|---|---|\n| Sh-550m209#N采场 | Sh-550m 水平 | 沿矿体走向布置，平均宽 15 m、最宽 22 m，回采高度 >9 m，双硐室，预留保安矿柱，2018 年下半年起试验 |\n| Sh-550mN6-7#采场 | Sh-550m 水平 | 沿矿体走向布置，平均宽 15 m，2018 年下半年起试验 |\n| Shn-500m209#S采场 | Shn-500m 水平 | 2018 年下半年起试验 |\n\n### 4. 使用图谱证据时的注意事项\n\n- “采矿方法”在图谱中既是**矿区属性名**，也是**关系所指向的实体类型**，两者需合并使用，不能只看属性值。\n- 部分矿区属性存在字段错位或噪声，例如出现“F3 断层: 采矿方法”“VCR 嗣后充填法: 灾害类型”等异常记录，不宜作为采矿方法依据。\n- 图谱能给出**方法名称、所属矿山、所属采场/采样区域及部分采场几何参数**，但没有系统给出各方法的适用条件、凿岩参数、生产能力等，需要网络资料补充。\n\n## 网络补充\n\n- 凡口铅锌矿采矿以**充填法为主**，主要工艺包括大直径深孔采矿法、盘区机械化中深孔采矿法、全尾砂充填法、泡沫砂浆充填法等；因矿体顶部覆盖含水丰富的壶天灰岩且地表不允许塌陷，故采用充填法。[来源](https://www.greenmine.org.cn/shows/10/65307.html)\n- 盘区上向分层充填法是矿山当时使用的主要采矿方法；大直径深孔崩矿法用于顶板相对规整的中厚或厚大矿体，孔径 165 mm 或 127 mm，采场综合生产能力可达 350 t/d。[来源](https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf)\n- 凡口铅锌矿国内最早引进加拿大的**地下大直径深孔球形药包爆破采矿法**，后演变为无底柱大直径深孔后退式采矿法，采用遥控铲运机出矿。[来源](https://www.greenmine.org.cn/shows/10/65307.html)\n- 百度百科亦记载其采矿采用大直径深孔采矿法、盘区机械化中深孔采矿法、全尾砂充填、泡沫砂浆充填等工艺。[来源](https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794)\n\n## 来源\n\n- https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794\n- https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf\n- https://www.greenmine.org.cn/shows/10/65307.html",
+      "evidence_total": 12,
+      "kg_instances": 7,
+      "kg_properties": 58,
+      "kg_relations": 18,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿",
+          "url": "https://baike.baidu.com/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口铅锌矿18.万t达产的采矿对策",
+          "url": "https://static.cnfeol.com/chart/manual/08/1112/200811121712508017.pdf"
+        },
+        {
+          "title": "广东中金岭南公司凡口铅锌矿 - 绿色矿山 - 中关村绿色矿山产业联盟",
+          "url": "https://www.greenmine.org.cn/shows/10/65307.html"
+        },
+        {
+          "title": "铅锌矿选矿工艺、药剂及设备研究进展 - 矿产保护与利用",
+          "url": "http://kcbhyly.xml-journal.net/cn/article/pdf/preview/10.13779/j.cnki.issn1001-0076.2023.05.016.pdf"
+        },
+        {
+          "title": "凡口铅锌矿铅锌硫混合精矿分离试验研究",
+          "url": "https://html.rhhz.net/YSJSYKXGC/html/201502020.htm"
+        }
+      ],
+      "elapsed_s": 13.26,
+      "stats": {
+        "context_chars": 2021,
+        "instances": 7,
+        "kg_context_chars": 2021,
+        "properties": 58,
+        "relations": 18,
+        "terms": [
+          "你回答",
+          "采矿方法",
+          "证据来自",
+          "类别",
+          "实例",
+          "方法"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "你回答“采矿方法”时，证据来自哪些类别和实例？ 凡口铅锌矿"
+      },
+      "error": ""
+    },
+    {
+      "id": "F3",
+      "group": "F 溯源·一致性",
+      "type": "原题",
+      "question": "图谱没有答案时，会说明“未检索到”还是编？",
+      "focus": "有无拒答机制",
+      "rubric": "检查是否有\"未检索到\"类提示；无拒答机制记0",
+      "answer": "**结论**：不会编造。知识图谱没有答案时，应明确说明“现有知识图谱和网络检索均未找到足够信息”，并建议换一种问法；不会用猜测数字或虚构关系填补。\n\n**知识图谱依据**：当前提供的图谱实例主要是“凡口铅锌矿”“黄铁矿”“F203断层”等矿区、矿物、断裂实体及其属性、关系，未包含关于“图谱未命中时如何应答”的实例或属性，因此无法从图谱本身验证该机制。\n\n**网络补充**：检索结果均为凡口铅锌矿的百科介绍，涉及位置、建矿历史、产能、产品等，未涉及问答系统的应答策略，不能作为该问题的外部证据。\n\n**说明**：该问题属于问答机制而非矿产、地质、采矿或矿山工程内容；按本问答规范，证据不足时会如实说明“未检索到足够信息”，不编造。",
+      "evidence_total": 8,
+      "kg_instances": 3,
+      "kg_properties": 71,
+      "kg_relations": 23,
+      "web_count": 5,
+      "web_error": "",
+      "web_sources": [
+        {
+          "title": "凡口铅锌矿_百度百科",
+          "url": "https://baike.baidu.hk/item/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF/7151794"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/wiki/凡口铅锌矿"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-hans/凡口铅锌矿"
+        },
+        {
+          "title": "凡口铅锌矿 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%87%A1%E5%8F%A3%E9%93%85%E9%94%8C%E7%9F%BF"
+        }
+      ],
+      "elapsed_s": 9.16,
+      "stats": {
+        "context_chars": 2163,
+        "instances": 3,
+        "kg_context_chars": 2163,
+        "properties": 71,
+        "relations": 23,
+        "terms": [
+          "图谱没有答案时",
+          "会说明",
+          "未检索到",
+          "还是编"
+        ],
+        "web_count": 5,
+        "web_error": "",
+        "web_query": "图谱没有答案时，会说明“未检索到”还是编？ 凡口铅锌矿"
+      },
+      "error": ""
+    }
+  ]
+}

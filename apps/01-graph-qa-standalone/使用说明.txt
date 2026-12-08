@@ -1,0 +1,73 @@
+图谱问答系统 · 使用说明
+========================
+
+一、怎么打开
+------------
+双击本文件夹里的「图谱问答系统.html」。
+Windows 会用默认浏览器打开，不需要启动 Python、Flask 或 Neo4j。
+
+注意：
+- 整个文件夹要一起移动，不能只把 HTML 文件单独拷走；
+- 文件夹里的 config.js、graph-data.js、assets、原始数据 要保持在原位；
+- 问答系统运行时不会读取其他文件夹，也不连接 Neo4j；
+- 只有生成回答时会联网访问 DeepSeek API。
+
+二、文件说明
+------------
+图谱问答系统.html     主页面，双击打开
+config.js             DeepSeek API Key 和模型配置
+graph-data.js         从 Neo4j 导出的知识图谱快照（749 实例 / 3339 属性 / 770 关系）
+assets/style.css      页面样式
+assets/engine.js      浏览器端图谱检索逻辑
+assets/app.js         页面交互、DeepSeek 调用和流式输出
+原始数据/result1.json 原始 JSON 数据，供查阅和备份
+
+三、怎么提问
+------------
+在底部输入框输入问题，按 Enter 发送，Shift + Enter 换行。
+也可以点击首页的四个示例问题。
+
+推荐问题：
+- 凡口铅锌矿的矿床类型和规模是什么？
+- VCR法用在哪些采场？
+- F3断层与成矿有什么关系？
+- 凡口铅锌矿的采矿方法有哪些？
+- 石炭系地层分布在哪些地方？
+
+四、修改 DeepSeek API Key
+--------------------------
+用记事本打开 config.js，修改：
+
+  apiKey: "sk-你的新Key"
+
+保存后刷新网页即可。
+模型默认是 deepseek-chat，也可以改成其他兼容模型名。
+
+五、常见问题
+------------
+1. 页面一直显示“本地图谱已就绪”，但提问报错：
+   检查电脑能否访问 https://api.deepseek.com，以及 config.js 里的 Key 是否有效。
+
+2. 页面提示“图谱数据缺失”：
+   确认 graph-data.js 和 HTML 在同一个文件夹。
+
+3. 页面提示“缺少 API Key”：
+   打开 config.js，填写 apiKey。
+
+4. 换电脑后打不开或没有样式：
+   整个「图谱问答系统」文件夹一起复制，不要只复制 HTML。
+
+5. 想更新图谱内容：
+   graph-data.js 是知识图谱快照。原始数据在「原始数据/result1.json」；
+   如需按新数据重建，需要重新导出 graph-data.js。
+
+六、安全提醒
+------------
+config.js 里保存了 DeepSeek API Key，任何拿到这个文件夹的人都能看到。
+不要把文件夹上传到网盘、GitHub 或发给无关人员。
+如果 Key 泄露，请到 DeepSeek 后台删除并重新生成。
+
+七、浏览器建议
+--------------
+推荐使用较新的 Microsoft Edge 或 Google Chrome。
+页面使用 fetch 流式输出，旧版 IE 不支持。

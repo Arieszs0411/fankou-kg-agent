@@ -1,0 +1,93 @@
+# Git 忽略规则
+# ---------------------------------------------------------------------------
+# 密钥与本地配置（最重要：绝不要提交真实 Key）
+.env
+.env.*
+!.env.example
+config.local.json
+secrets.json
+
+# 向量模型权重（体积大，需自行下载）
+apps/*/models/
+models/
+*.safetensors
+*.onnx
+*.onnx_data
+*.pt
+*.pth
+*.bin
+
+# 运行时产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# 抽取流水线的运行产物
+pipeline/extraction/output/*
+!pipeline/extraction/output/README.txt
+!pipeline/extraction/output/.gitkeep
+pipeline/extraction/cache/llm_cache/*
+!pipeline/extraction/cache/.gitkeep
+pipeline/extraction/logs/*
+!pipeline/extraction/logs/README.txt
+!pipeline/extraction/logs/.gitkeep
+pipeline/extraction/eval_output/*
+!pipeline/extraction/eval_output/README.txt
+!pipeline/extraction/eval_output/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+!pipeline/extraction/logs/.gitkeep
+*.tmp
+*.bak
+*.orig
+
+# 数据大文件（如需版本化请用 Git LFS）
+*.faiss
+# 例外：随仓库提供的 BGE-M3 索引（5.9 MB），开箱即可用
+!apps/03-graph-rag-vector/kg_bge_m3.faiss
+*.dump
+*.mp4
+*.zip
+
+# 本地实验输出
+/tmp/
+/scratch/
