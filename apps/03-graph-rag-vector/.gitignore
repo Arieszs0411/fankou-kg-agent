@@ -4,3 +4,4 @@ __pycache__/
 kg_bge_m3.faiss
 models/
 
+!kg_bge_m3.faiss
